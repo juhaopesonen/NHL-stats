@@ -6043,7 +6043,6 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-11-29,8477940.0,Nikolaj Ehlers,CAR,LW,Out,Lower Body,2026-11-30,2026-11-28,https://www.espn.com/nhl/player/_/id/3114741
 2026-11-29,8483485.0,Denton Mateychuk,CBJ,D,Day-To-Day,Concussion,2026-11-30,2026-11-28,https://www.espn.com/nhl/player/_/id/5080156
 2026-11-29,8482747.0,Brennan Othmann,CGY,LW,Out,Upper Body,2026-12-03,2026-11-28,https://www.espn.com/nhl/player/_/id/4874733
-2026-11-29,8476456.0,Jonathan Huberdeau,CGY,LW,Injured Reserve,Hip,2026-12-03,2026-11-19,https://www.espn.com/nhl/player/_/id/2562606
 2026-11-29,8480860.0,Kevin Bahl,CGY,D,Injured Reserve,Achilles,2027-09-15,2026-11-08,https://www.espn.com/nhl/player/_/id/4378686
 2026-11-29,8481524.0,Bowen Byram,CHI,D,Injured Reserve,Upper Body,2026-11-30,2026-11-21,https://www.espn.com/nhl/player/_/id/4565225
 2026-11-29,8484144.0,Connor Bedard,CHI,C,Injured Reserve,Shoulder,2027-03-23,2026-11-24,https://www.espn.com/nhl/player/_/id/5149125
@@ -6091,7 +6090,6 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-11-29,8483685.0,Aidan Thompson,NYR,C,Injured Reserve,Undisclosed,2026-11-30,2026-09-29,https://www.espn.com/nhl/player/_/id/5136624
 2026-11-29,8485957.0,Alberts Smits,NYR,D,Injured Reserve,Upper Body,2027-01-30,2026-11-21,https://www.espn.com/nhl/player/_/id/5334662
 2026-11-29,8484210.0,Gabe Perreault,NYR,RW,Injured Reserve,Lower Body,2026-12-31,2026-11-26,https://www.espn.com/nhl/player/_/id/5149204
-2026-11-29,8478048.0,Igor Shesterkin,NYR,G,Injured Reserve,Knee,2027-09-15,2026-10-11,https://www.espn.com/nhl/player/_/id/3151297
 2026-11-29,,Joe Veleno,NYR,C,Injured Reserve,Lower Body,2026-12-27,2026-11-20,https://www.espn.com/nhl/player/_/id/4352804
 2026-11-29,8477416.0,Oliver Bjorkstrand,NYR,RW,Injured Reserve,Upper Body,2027-01-30,2026-11-21,https://www.espn.com/nhl/player/_/id/3042095
 2026-11-29,8481604.0,Pavel Dorofeyev,NYR,RW,Injured Reserve,Lower Body,2026-11-30,2026-11-24,https://www.espn.com/nhl/player/_/id/4587588
@@ -6119,7 +6117,6 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-11-29,8478443.0,Brandon Carlo,STL,D,Injured Reserve,Lower Body,2026-12-02,2026-11-24,https://www.espn.com/nhl/player/_/id/3904175
 2026-11-29,8479346.0,Dillon Dube,STL,C,Injured Reserve,Neck,2026-12-04,2026-10-10,https://www.espn.com/nhl/player/_/id/4063268
 2026-11-29,8483516.0,Jimmy Snuggerud,STL,RW,Injured Reserve,Upper Body,2026-12-02,2026-11-27,https://www.espn.com/nhl/player/_/id/5080171
-2026-11-29,8476792.0,Torey Krug,STL,D,Injured Reserve,Ankle,2027-07-01,2026-10-13,https://www.espn.com/nhl/player/_/id/2952729
 2026-11-29,8481006.0,Tyler Tucker,STL,D,Injured Reserve,Knee,2026-12-12,2026-09-30,https://www.espn.com/nhl/player/_/id/4587904
 2026-11-29,8479542.0,Brandon Hagel,TBL,LW,Out,Lower Body,2026-12-02,2026-11-28,https://www.espn.com/nhl/player/_/id/4065019
 2026-11-29,8483447.0,Conor Geekie,TBL,C,Injured Reserve,Shoulder,2027-03-30,2026-11-24,https://www.espn.com/nhl/player/_/id/5080155
@@ -6151,7 +6148,6 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-11-29,8476331.0,Dylan DeMelo,WPG,D,Injured Reserve,Lower Body,2026-12-26,2026-11-19,https://www.espn.com/nhl/player/_/id/2590861
 2026-11-29,8482765.0,Isak Rosen,WPG,RW,Injured Reserve,Undisclosed,2026-11-30,2026-11-17,https://www.espn.com/nhl/player/_/id/4874731
 2026-11-29,8477504.0,Josh Morrissey,WPG,D,Out,Lower Body,2026-11-30,2026-11-29,https://www.espn.com/nhl/player/_/id/3042016
-2026-11-29,8475760.0,Nick Bjugstad,WPG,C,Injured Reserve,Pectoral,2027-03-11,2026-10-23,https://www.espn.com/nhl/player/_/id/5828
 2026-11-29,8476480.0,Vladislav Namestnikov,WPG,C,Injured Reserve,Lower Body,2026-12-06,2026-10-23,https://www.espn.com/nhl/player/_/id/2562622
 2026-11-29,8479345.0,Jakob Chychrun,WSH,D,Day-To-Day,Upper Body,2026-12-01,2026-11-29,https://www.espn.com/nhl/player/_/id/4024950
 2026-11-29,8479385.0,Jordan Kyrou,WSH,RW,Injured Reserve,Upper Body,2026-12-01,2026-11-27,https://www.espn.com/nhl/player/_/id/4062251
