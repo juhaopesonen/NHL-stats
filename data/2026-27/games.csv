@@ -413,3 +413,16 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020412,2026-11-27,2,WPG,NYI,Winnipeg Jets,New York Islanders,3,1,37,27,REG
 2026020413,2026-11-27,2,PIT,BUF,Pittsburgh Penguins,Buffalo Sabres,6,3,29,23,REG
 2026020414,2026-11-27,2,SEA,EDM,Seattle Kraken,Edmonton Oilers,4,2,32,27,REG
+2026020415,2026-11-28,2,MTL,VGK,Montréal Canadiens,Vegas Golden Knights,2,6,24,20,REG
+2026020416,2026-11-28,2,TBL,FLA,Tampa Bay Lightning,Florida Panthers,2,1,21,17,REG
+2026020417,2026-11-28,2,NSH,DET,Nashville Predators,Detroit Red Wings,3,2,21,34,REG
+2026020418,2026-11-28,2,WPG,NJD,Winnipeg Jets,New Jersey Devils,1,2,31,30,REG
+2026020419,2026-11-28,2,CGY,NYR,Calgary Flames,New York Rangers,0,1,30,29,REG
+2026020420,2026-11-28,2,TOR,PIT,Toronto Maple Leafs,Pittsburgh Penguins,2,3,17,41,OT
+2026020421,2026-11-28,2,OTT,CAR,Ottawa Senators,Carolina Hurricanes,2,3,25,37,REG
+2026020422,2026-11-28,2,WSH,STL,Washington Capitals,St. Louis Blues,4,1,33,15,REG
+2026020423,2026-11-28,2,NYI,PHI,New York Islanders,Philadelphia Flyers,2,1,26,22,REG
+2026020424,2026-11-28,2,UTA,DAL,Utah Mammoth,Dallas Stars,4,7,39,28,REG
+2026020425,2026-11-28,2,SJS,COL,San Jose Sharks,Colorado Avalanche,3,6,30,28,REG
+2026020426,2026-11-28,2,ANA,LAK,Anaheim Ducks,Los Angeles Kings,4,5,34,31,REG
+2026020427,2026-11-28,2,EDM,SEA,Edmonton Oilers,Seattle Kraken,3,2,28,21,OT
