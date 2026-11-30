@@ -30,6 +30,7 @@ a{color:var(--accent)}
 .insights li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:flex;gap:12px;align-items:baseline}
 .tag{flex:none;font-size:12px;font-weight:600;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 10px;white-space:nowrap}
 .insights a{margin-left:auto;font-size:13px;white-space:nowrap}
+.tags{display:flex;flex-direction:column;gap:4px;flex:none;align-items:flex-start}
 .games{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
 .game{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .score{display:flex;justify-content:space-between;align-items:center;font-size:20px;font-weight:700}
@@ -106,7 +107,8 @@ def _insight_list(items: list[Insight]) -> str:
     rows = []
     for i in items:
         link = f'<a href="#g{i.game_id}">ottelu</a>' if i.game_id else ""
-        rows.append(f'<li><span class="tag">{escape(i.kind)}</span><span>{escape(i.text)}</span>{link}</li>')
+        tags = "".join(f'<span class="tag">{escape(k)}</span>' for k in [i.kind] + i.extra)
+        rows.append(f'<li><span class="tags">{tags}</span><span>{escape(i.text)}</span>{link}</li>')
     return f'<ul class="insights">{"".join(rows)}</ul>'
 
 

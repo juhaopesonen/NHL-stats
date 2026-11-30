@@ -1,5 +1,5 @@
 """Analyysi: nostetaan yön peleistä kiinnostavat yksityiskohdat."""
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 import pandas as pd
 
@@ -15,6 +15,9 @@ class Insight:
     score: float    # suurempi = tärkeämpi
     game_id: int | None = None
     player_id: int | None = None
+    extra: list[str] = field(default_factory=list)  # niputettujen nostojen muut aiheet
+    group: bool = False   # 5–7 pelin pisteputki: kootaan yhteiseen nostoon, ellei pelaajalla ole muita
+    streak: int = 0
 
 
 def _trailing(values, predicate) -> int:
@@ -28,7 +31,7 @@ def _trailing(values, predicate) -> int:
 
 def player_insights(day: str, skaters: pd.DataFrame) -> list[Insight]:
     """Putket, isot illat, päättyneet paastot ja peliaikapoikkeamat."""
-    out, grouped = [], []
+    out = []
     season = skaters[skaters.date <= day].sort_values(["date", "game_id"])
     for _, g in season.groupby("player_id", sort=False):
         last = g.iloc[-1]
@@ -47,7 +50,11 @@ def player_insights(day: str, skaters: pd.DataFrame) -> list[Insight]:
                 f"(putken aikana {run.goals.sum()}+{run.assists.sum()}).",
                 40 + 5 * streak, gid))
         elif streak >= c.POINT_STREAK_GROUP:
-            grouped.append((streak, who))
+            run = g.iloc[-streak:]
+            out.append(Insight("Pisteputki",
+                f"{who} jatkoi pisteputkensa {streak} otteluun "
+                f"(putken aikana {run.goals.sum()}+{run.assists.sum()}).",
+                40 + 5 * streak, gid, group=True, streak=streak))
 
         gstreak = _trailing(goals, lambda v: v > 0)
         if gstreak >= c.GOAL_STREAK_MIN:
@@ -94,12 +101,6 @@ def player_insights(day: str, skaters: pd.DataFrame) -> list[Insight]:
         for item in out[start:]:
             item.player_id = int(last.player_id)
 
-    if grouped:
-        grouped.sort(key=lambda x: (-x[0], x[1]))
-        names = ", ".join(f"{who} {n}" for n, who in grouped)
-        out.append(Insight("Pisteputket",
-            f"Pisteputki jatkui {len(grouped)} pelaajalla (peliä putkessa): {names}.",
-            45 + 5 * grouped[0][0]))
     return out
 
 
@@ -186,6 +187,43 @@ def injury_insights(day: str, skaters: pd.DataFrame, goalies: pd.DataFrame,
     return out
 
 
+def _merge_by_player(items: list[Insight], skaters: pd.DataFrame, goalies: pd.DataFrame,
+                     day: str) -> list[Insight]:
+    """Niputtaa saman pelaajan nostot yhdeksi ja kokoaa yksittäiset 5–7 pelin putket yhteen."""
+    night = pd.concat([skaters[skaters.date == day], goalies[goalies.date == day]])
+    who_of = {int(p): f"{n} ({t})" for p, n, t in zip(night.player_id, night["name"], night.team)}
+    by_player: dict[int, list[Insight]] = {}
+    out = []
+    for i in items:
+        if i.player_id is None:
+            out.append(i)
+        else:
+            by_player.setdefault(i.player_id, []).append(i)
+
+    grouped = []
+    for pid, lst in by_player.items():
+        if len(lst) == 1:
+            (grouped if lst[0].group else out).append(lst[0])
+            continue
+        lst.sort(key=lambda i: -i.score)
+        main, who = lst[0], who_of.get(pid, "")
+        parts = []
+        for i in lst:
+            t = i.text[len(who):] if who and i.text.startswith(who) else i.text
+            parts.append(t.lstrip(": ").rstrip("."))
+        out.append(Insight(main.kind, f"{who}: " + "; ".join(parts) + ".",
+                           main.score + 5 * (len(lst) - 1), main.game_id, pid,
+                           extra=[i.kind for i in lst[1:] if i.kind != main.kind]))
+
+    if grouped:
+        grouped.sort(key=lambda i: (-i.streak, i.text))
+        names = ", ".join(f"{who_of.get(i.player_id, '?')} {i.streak}" for i in grouped)
+        out.append(Insight("Pisteputket",
+            f"Pisteputki jatkui {len(grouped)} pelaajalla (peliä putkessa): {names}.",
+            45 + 5 * grouped[0].streak))
+    return out
+
+
 def build(day, games, skaters, goalies, xg, inj: pd.DataFrame | None = None) -> list[Insight]:
     hurt = injury_insights(day, skaters, goalies, inj if inj is not None else pd.DataFrame())
     hurt_ids = {i.player_id for i in hurt}
@@ -193,6 +231,7 @@ def build(day, games, skaters, goalies, xg, inj: pd.DataFrame | None = None) -> 
              if not (i.kind == "Peliaika" and i.player_id in hurt_ids)]  # loukkaantuminen selittää
     items += hurt + xg_insights(
         day, games, skaters, goalies, xg["xg_players"], xg["xg_teams"], xg["xg_goalies"])
+    items = _merge_by_player(items, skaters, goalies, day)
     return sorted(items, key=lambda i: i.score, reverse=True)
 
 
