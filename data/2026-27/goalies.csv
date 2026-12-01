@@ -901,3 +901,5 @@ game_id,date,player_id,name,team,opp,shots_against,saves,goals_against,decision,
 2026020428,2026-11-29,8481519,Spencer Knight,CHI,MIN,23,21,2,W,True,3600
 2026020429,2026-11-29,8480022,Michael DiPietro,BOS,VAN,23,20,3,W,True,3767
 2026020429,2026-11-29,8482447,Leevi Meriläinen,VAN,BOS,38,34,4,O,True,3708
+2026020430,2026-11-30,8476999,Linus Ullmark,OTT,NSH,28,26,2,W,True,3600
+2026020430,2026-11-30,8477424,Juuse Saros,NSH,OTT,30,27,3,L,True,3510
