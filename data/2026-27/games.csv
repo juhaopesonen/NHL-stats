@@ -429,3 +429,8 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020428,2026-11-29,2,MIN,CHI,Minnesota Wild,Chicago Blackhawks,2,3,23,22,REG
 2026020429,2026-11-29,2,VAN,BOS,Vancouver Canucks,Boston Bruins,3,4,23,38,OT
 2026020430,2026-11-30,2,OTT,NSH,Ottawa Senators,Nashville Predators,3,2,30,28,REG
+2026020431,2026-11-30,2,CAR,NYR,Carolina Hurricanes,New York Rangers,5,0,35,30,REG
+2026020432,2026-11-30,2,CBJ,PIT,Columbus Blue Jackets,Pittsburgh Penguins,5,3,30,25,REG
+2026020433,2026-11-30,2,PHI,TOR,Philadelphia Flyers,Toronto Maple Leafs,2,3,21,31,REG
+2026020434,2026-11-30,2,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,3,2,16,26,REG
+2026020435,2026-11-30,2,MTL,UTA,Montréal Canadiens,Utah Mammoth,0,1,31,21,OT
