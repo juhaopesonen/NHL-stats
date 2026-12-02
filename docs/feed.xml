@@ -6,7 +6,14 @@
   <atom:link href="https://juhaopesonen.github.io/NHL-stats/feed.xml" rel="self" type="application/rss+xml"/>
   <description>NHL:n yön otteluiden syvädata ja nostot suomeksi: xG, putket, suomalaiset ja loukkaantumiset.</description>
   <language>fi</language>
-  <lastBuildDate>Tue, 01 Dec 2026 15:12:12 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:23:51 +0000</lastBuildDate>
+  <item>
+    <title>NHL-yöraportti 1.12.2026 – 0 ottelua</title>
+    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-01.html</link>
+    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-01.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:23:51 +0000</pubDate>
+    <description>&lt;p&gt;Ottelut tiistai 1.12.2026.&lt;/p&gt;&lt;ul&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: ei pelanneita yöllä&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-01.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>NHL-yöraportti 30.11.2026 – 6 ottelua</title>
     <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-30.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-02.html</guid>
     <pubDate>Tue, 03 Nov 2026 06:37:05 +0000</pubDate>
     <description>&lt;p&gt;Ottelut maanantai 2.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sam Reinhart (FLA) on tehnyt maalin 3 ottelussa peräkkäin (yhteensä 3 maalia).&lt;/li&gt;&lt;li&gt;Mitch Marner (VGK) jatkoi pisteputkensa 10 otteluun (putken aikana 1+14).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 4 pelaajalla (peliä putkessa): Connor Bedard (CHI) 6, Devon Toews (COL) 5, Nathan MacKinnon (COL) 5, Roman Kantserov (CHI) 5.&lt;/li&gt;&lt;li&gt;Matthew Poitras (BOS) pelasi yöllä 3.13 – nyt päivittäinen arvio, vamma: ei kerrottu, arvioitu paluu 5.11. (n. 2 pv).&lt;/li&gt;&lt;li&gt;Artturi Lehkonen (COL): 9 ottelun pisteputki katkesi yön peliin.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 5 pelasi, yhteensä 0+0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-02.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>NHL-yöraportti 1.11.2026 – 5 ottelua</title>
-    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-01.html</link>
-    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-01.html</guid>
-    <pubDate>Mon, 02 Nov 2026 06:41:58 +0000</pubDate>
-    <description>&lt;p&gt;Ottelut sunnuntai 1.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Cutter Gauthier (ANA): teki hattutempun, tehot 3+0; teki 3 maalia vain 0,62 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Connor McDavid (EDM) jatkoi pisteputkensa 15 otteluun (putken aikana 9+30).&lt;/li&gt;&lt;li&gt;Drake Batherson (OTT) jatkoi pisteputkensa 8 otteluun (putken aikana 6+7).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 9 pelaajalla (peliä putkessa): Mikhail Sergachev (UTA) 7, Jackson Blake (CAR) 6, Jackson LaCombe (ANA) 6, Nikolaj Ehlers (CAR) 6, Joel Eriksson Ek (MIN) 5, Kirill Kaprizov (MIN) 5, Matt Boldy (MIN) 5, Pavel Dorofeyev (NYR) 5, Quinn Hughes (MIN) 5.&lt;/li&gt;&lt;li&gt;Pyotr Kochetkov (CAR) torjui 26/26 ja päästi 3,02 maalia odotettua vähemmän (GSAx).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 8 pelasi, yhteensä 3+2 – Sebastian Aho 1+1, Juuso Välimäki 1+0, Jesperi Kotkaniemi 1+0, Mikael Granlund 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-01.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
