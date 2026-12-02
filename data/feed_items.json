@@ -620,9 +620,15 @@
   "title": "NHL-yöraportti 30.11.2026 – 6 ottelua"
  },
  "2026-12-01": {
-  "finns": "ei pelanneita yöllä",
-  "highlights": [],
+  "finns": "9 pelasi, yhteensä 0+4 – Aleksander Barkov 0+2, Niko Mikkola 0+1, Konsta Helenius 0+1",
+  "highlights": [
+   "Connor McDavid (EDM): on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 4 maalia); jatkoi pisteputkensa 6 otteluun (putken aikana 4+5).",
+   "Leon Draisaitl (EDM) on tehnyt maalin 3 ottelussa peräkkäin (yhteensä 3 maalia).",
+   "Pisteputki jatkui 4 pelaajalla (peliä putkessa): Evan Bouchard (EDM) 6, Sam Bennett (FLA) 6, Brock Nelson (COL) 5, T.J. Hughes (COL) 5.",
+   "Devin Cooley (CGY) torjui 29/30 ja päästi 2,32 maalia odotettua vähemmän (GSAx).",
+   "Casey Mittelstadt (BOS) pelasi yöllä 4.20 – nyt päivittäinen arvio, vamma: alavartalo, arvioitu paluu 5.12. (n. 3 pv)."
+  ],
   "published": "2026-12-02T00:23:51+00:00",
-  "title": "NHL-yöraportti 1.12.2026 – 0 ottelua"
+  "title": "NHL-yöraportti 1.12.2026 – 6 ottelua"
  }
 }
