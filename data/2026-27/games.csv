@@ -440,3 +440,5 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020439,2026-12-01,2,VAN,WSH,Vancouver Canucks,Washington Capitals,0,3,23,21,REG
 2026020440,2026-12-01,2,COL,BOS,Colorado Avalanche,Boston Bruins,6,3,40,23,REG
 2026020441,2026-12-01,2,BUF,EDM,Buffalo Sabres,Edmonton Oilers,2,3,31,22,SO
+2026020442,2026-12-01,2,DAL,SEA,Dallas Stars,Seattle Kraken,4,2,34,16,REG
+2026020443,2026-12-01,2,MIN,ANA,Minnesota Wild,Anaheim Ducks,5,4,29,26,OT
