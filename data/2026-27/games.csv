@@ -455,3 +455,6 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020454,2026-12-03,2,CHI,NSH,Chicago Blackhawks,Nashville Predators,0,6,11,34,REG
 2026020455,2026-12-03,2,BUF,CGY,Buffalo Sabres,Calgary Flames,4,0,23,35,REG
 2026020456,2026-12-03,2,WSH,EDM,Washington Capitals,Edmonton Oilers,2,4,33,31,REG
+2026020457,2026-12-03,2,DAL,SEA,Dallas Stars,Seattle Kraken,3,4,28,15,REG
+2026020458,2026-12-03,2,UTA,VGK,Utah Mammoth,Vegas Golden Knights,1,6,23,34,REG
+2026020459,2026-12-03,2,MIN,LAK,Minnesota Wild,Los Angeles Kings,5,3,30,23,REG
