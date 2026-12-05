@@ -6,7 +6,14 @@
   <atom:link href="https://juhaopesonen.github.io/NHL-stats/feed.xml" rel="self" type="application/rss+xml"/>
   <description>NHL:n yön otteluiden syvädata ja nostot suomeksi: xG, putket, suomalaiset ja loukkaantumiset.</description>
   <language>fi</language>
-  <lastBuildDate>Fri, 04 Dec 2026 20:54:48 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 08:14:50 +0000</lastBuildDate>
+  <item>
+    <title>NHL-yöraportti 4.12.2026 – 4 ottelua</title>
+    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-04.html</link>
+    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-04.html</guid>
+    <pubDate>Sat, 05 Dec 2026 08:14:50 +0000</pubDate>
+    <description>&lt;p&gt;Ottelut perjantai 4.12.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Macklin Celebrini (SJS): on tehnyt maalin 5 ottelussa peräkkäin (yhteensä 5 maalia); jatkoi pisteputkensa 5 otteluun (putken aikana 5+3).&lt;/li&gt;&lt;li&gt;Zach Benson (BUF): on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 5 maalia); jatkoi pisteputkensa 7 otteluun (putken aikana 6+7); keräsi 4 pistettä (2+2).&lt;/li&gt;&lt;li&gt;Jimmy Snuggerud (STL): jatkoi pisteputkensa 6 otteluun (putken aikana 6+4); keräsi 3 pistettä (2+1).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 2 pelaajalla (peliä putkessa): Frank Vatrano (ANA) 5, Ivar Stenberg (SJS) 5.&lt;/li&gt;&lt;li&gt;Kevin Korchinski (CHI) pelasi yöllä 4.03 – nyt sivussa, vamma: ei kerrottu, arvioitu paluu 8.12. (n. 3 pv).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 8 pelasi, yhteensä 2+3 – Mikael Granlund 1+1, Konsta Helenius 1+0, Matias Maccelli 0+1, Ville Ottavainen 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-04.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>NHL-yöraportti 3.12.2026 – 12 ottelua</title>
     <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-03.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-05.html</guid>
     <pubDate>Fri, 06 Nov 2026 06:43:04 +0000</pubDate>
     <description>&lt;p&gt;Ottelut torstai 5.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Logan Cooley (UTA): teki hattutempun, tehot 3+1; teki 3 maalia vain 0,71 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Cutter Gauthier (ANA): on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 9 maalia); jatkoi pisteputkensa 6 otteluun (putken aikana 9+3).&lt;/li&gt;&lt;li&gt;Evan Bouchard (EDM): on tehnyt maalin 3 ottelussa peräkkäin (yhteensä 3 maalia); jatkoi pisteputkensa 5 otteluun (putken aikana 3+6).&lt;/li&gt;&lt;li&gt;Connor McDavid (EDM): jatkoi pisteputkensa 17 otteluun (putken aikana 10+34); keräsi 4 pistettä (1+3).&lt;/li&gt;&lt;li&gt;Mikhail Sergachev (UTA) jatkoi pisteputkensa 9 otteluun (putken aikana 3+8).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 17 pelasi, yhteensä 3+3 – Sebastian Aho 0+2, Jesperi Kotkaniemi 1+0, Mikko Rantanen 1+0, Kasperi Kapanen 1+0, Mikael Granlund 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-05.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>NHL-yöraportti 4.11.2026 – 4 ottelua</title>
-    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-04.html</link>
-    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-04.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:41:44 +0000</pubDate>
-    <description>&lt;p&gt;Ottelut keskiviikko 4.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Adrian Kempe (LAK): teki hattutempun, tehot 3+1; teki 3 maalia vain 0,69 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Sandis Vilmanis (FLA): keräsi 4 pistettä (2+2); teki 2 maalia vain 0,32 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Artemi Panarin (LAK) keräsi 4 pistettä (0+4).&lt;/li&gt;&lt;li&gt;Sam Reinhart (FLA): on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 4 maalia); jatkoi pisteputkensa 5 otteluun (putken aikana 4+4); keräsi 3 pistettä (1+2).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 5 pelaajalla (peliä putkessa): Berkly Catton (SEA) 7, Connor Bedard (CHI) 7, Roman Kantserov (CHI) 6, Carter Verhaeghe (FLA) 5, Zach Benson (BUF) 5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 10 pelasi, yhteensä 2+2 – Erik Haula 1+1, Joel Armia 1+0, Kaapo Kakko 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-04.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

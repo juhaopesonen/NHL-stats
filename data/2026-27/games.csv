@@ -458,3 +458,7 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020457,2026-12-03,2,DAL,SEA,Dallas Stars,Seattle Kraken,3,4,28,15,REG
 2026020458,2026-12-03,2,UTA,VGK,Utah Mammoth,Vegas Golden Knights,1,6,23,34,REG
 2026020459,2026-12-03,2,MIN,LAK,Minnesota Wild,Los Angeles Kings,5,3,30,23,REG
+2026020460,2026-12-04,2,SJS,NYI,San Jose Sharks,New York Islanders,3,2,31,29,REG
+2026020461,2026-12-04,2,CHI,STL,Chicago Blackhawks,St. Louis Blues,0,3,19,34,REG
+2026020462,2026-12-04,2,BUF,VAN,Buffalo Sabres,Vancouver Canucks,6,4,19,25,REG
+2026020463,2026-12-04,2,SEA,ANA,Seattle Kraken,Anaheim Ducks,4,7,16,27,REG
