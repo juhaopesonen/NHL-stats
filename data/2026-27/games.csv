@@ -462,3 +462,15 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020461,2026-12-04,2,CHI,STL,Chicago Blackhawks,St. Louis Blues,0,3,19,34,REG
 2026020462,2026-12-04,2,BUF,VAN,Buffalo Sabres,Vancouver Canucks,6,4,19,25,REG
 2026020463,2026-12-04,2,SEA,ANA,Seattle Kraken,Anaheim Ducks,4,7,16,27,REG
+2026020464,2026-12-05,2,DET,BOS,Detroit Red Wings,Boston Bruins,3,6,31,21,REG
+2026020465,2026-12-05,2,FLA,MTL,Florida Panthers,Montréal Canadiens,2,4,25,30,REG
+2026020466,2026-12-05,2,CBJ,NSH,Columbus Blue Jackets,Nashville Predators,2,1,25,21,REG
+2026020467,2026-12-05,2,NJD,PIT,New Jersey Devils,Pittsburgh Penguins,7,4,35,32,REG
+2026020468,2026-12-05,2,WSH,CGY,Washington Capitals,Calgary Flames,10,3,28,25,REG
+2026020469,2026-12-05,2,TBL,OTT,Tampa Bay Lightning,Ottawa Senators,0,4,27,17,REG
+2026020470,2026-12-05,2,COL,NYR,Colorado Avalanche,New York Rangers,4,3,39,18,OT
+2026020471,2026-12-05,2,TOR,CAR,Toronto Maple Leafs,Carolina Hurricanes,3,4,25,39,OT
+2026020472,2026-12-05,2,WPG,VGK,Winnipeg Jets,Vegas Golden Knights,2,3,21,33,REG
+2026020473,2026-12-05,2,PHI,MIN,Philadelphia Flyers,Minnesota Wild,1,2,17,22,REG
+2026020474,2026-12-05,2,UTA,LAK,Utah Mammoth,Los Angeles Kings,1,4,24,35,REG
+2026020475,2026-12-05,2,DAL,VAN,Dallas Stars,Vancouver Canucks,5,2,31,12,REG
