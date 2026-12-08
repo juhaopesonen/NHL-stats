@@ -1011,3 +1011,5 @@ game_id,date,player_id,name,team,opp,shots_against,saves,goals_against,decision,
 2026020480,2026-12-06,8480843,Lukas Dostal,ANA,WPG,24,21,3,W,True,3600
 2026020481,2026-12-06,8480045,Ukko-Pekka Luukkonen,BUF,SEA,21,17,4,L,True,3517
 2026020481,2026-12-06,8483668,Nikke Kokko,SEA,BUF,38,35,3,W,True,3600
+2026020482,2026-12-07,8478009,Ilya Sorokin,NYI,COL,36,35,1,O,True,3900
+2026020482,2026-12-07,8484996,Ilya Nabokov,COL,NYI,28,27,1,W,True,3900
