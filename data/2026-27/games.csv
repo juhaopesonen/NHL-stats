@@ -481,3 +481,6 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020480,2026-12-06,2,WPG,ANA,Winnipeg Jets,Anaheim Ducks,3,4,24,27,REG
 2026020481,2026-12-06,2,BUF,SEA,Buffalo Sabres,Seattle Kraken,3,5,38,22,REG
 2026020482,2026-12-07,2,COL,NYI,Colorado Avalanche,New York Islanders,2,1,36,28,SO
+2026020483,2026-12-07,2,CBJ,TBL,Columbus Blue Jackets,Tampa Bay Lightning,3,2,21,37,SO
+2026020484,2026-12-07,2,NJD,NYR,New Jersey Devils,New York Rangers,9,2,40,23,REG
+2026020485,2026-12-07,2,WSH,VAN,Washington Capitals,Vancouver Canucks,4,2,22,19,REG
