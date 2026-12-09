@@ -704,9 +704,15 @@
   "title": "NHL-yöraportti 7.12.2026 – 4 ottelua"
  },
  "2026-12-08": {
-  "finns": "ei pelanneita yöllä",
-  "highlights": [],
+  "finns": "18 pelasi, yhteensä 5+7 – Sebastian Aho 1+2, Eetu Luostarinen 2+0, Aleksander Barkov 1+1, Viljami Marjala 1+0, Anton Lundell 0+1",
+  "highlights": [
+   "Brady Tkachuk (FLA): teki hattutempun, tehot 3+0; teki 3 maalia vain 0,91 ixG:n laukauksista.",
+   "Connor McDavid (EDM) jatkoi pisteputkensa 9 otteluun (putken aikana 6+9).",
+   "Jackson Blake (CAR) jatkoi pisteputkensa 8 otteluun (putken aikana 5+4).",
+   "Pisteputki jatkui 6 pelaajalla (peliä putkessa): Ivar Stenberg (SJS) 7, Leon Draisaitl (EDM) 6, Steven Stamkos (NSH) 6, Brandon Montour (SEA) 5, Evgeni Malkin (PIT) 5, Nazem Kadri (COL) 5.",
+   "Quinn Hughes (MIN): 15 ottelun pisteputki katkesi yön peliin."
+  ],
   "published": "2026-12-08T23:35:55+00:00",
-  "title": "NHL-yöraportti 8.12.2026 – 0 ottelua"
+  "title": "NHL-yöraportti 8.12.2026 – 10 ottelua"
  }
 }
