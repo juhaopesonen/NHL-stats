@@ -716,9 +716,15 @@
   "title": "NHL-yöraportti 8.12.2026 – 10 ottelua"
  },
  "2026-12-09": {
-  "finns": "ei pelanneita yöllä",
-  "highlights": [],
+  "finns": "7 pelasi, yhteensä 0+4 – Lenni Hameenaho 0+1, Mikko Rantanen 0+1, Roope Hintz 0+1, Arttu Hyry 0+1",
+  "highlights": [
+   "Nico Hischier (NJD): teki hattutempun, tehot 3+0; jatkoi pisteputkensa 8 otteluun (putken aikana 8+8).",
+   "Luke Hughes (NJD) keräsi 3 pistettä (1+2).",
+   "Pisteputki jatkui 6 pelaajalla (peliä putkessa): Connor Brown (NJD) 7, Jack Hughes (NJD) 7, Mikko Rantanen (DAL) 6, Justin Hryckowian (DAL) 5, Luke Evangelista (NJD) 5, Timo Meier (NJD) 5.",
+   "Ben Chiarot (DET) katkaisi 29 ottelun maalittoman jakson.",
+   "Nate Danielson (DET) pelasi 15.48, kun aiempi keskiarvo on 11.02."
+  ],
   "published": "2026-12-09T22:46:21+00:00",
-  "title": "NHL-yöraportti 9.12.2026 – 0 ottelua"
+  "title": "NHL-yöraportti 9.12.2026 – 2 ottelua"
  }
 }

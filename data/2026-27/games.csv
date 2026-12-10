@@ -494,3 +494,5 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020493,2026-12-08,2,NSH,CGY,Nashville Predators,Calgary Flames,5,6,34,33,REG
 2026020494,2026-12-08,2,EDM,MIN,Edmonton Oilers,Minnesota Wild,5,1,32,18,REG
 2026020495,2026-12-08,2,SEA,SJS,Seattle Kraken,San Jose Sharks,4,5,20,39,OT
+2026020496,2026-12-09,2,DET,NJD,Detroit Red Wings,New Jersey Devils,1,7,26,27,REG
+2026020497,2026-12-09,2,TOR,DAL,Toronto Maple Leafs,Dallas Stars,0,3,29,21,REG
