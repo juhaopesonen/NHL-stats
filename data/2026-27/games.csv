@@ -497,3 +497,13 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020496,2026-12-09,2,DET,NJD,Detroit Red Wings,New Jersey Devils,1,7,26,27,REG
 2026020497,2026-12-09,2,TOR,DAL,Toronto Maple Leafs,Dallas Stars,0,3,30,21,REG
 2026020498,2026-12-09,2,SJS,LAK,San Jose Sharks,Los Angeles Kings,3,6,30,29,REG
+2026020499,2026-12-10,2,EDM,BUF,Edmonton Oilers,Buffalo Sabres,3,1,29,26,REG
+2026020500,2026-12-10,2,ANA,MTL,Anaheim Ducks,Montréal Canadiens,4,3,24,23,OT
+2026020501,2026-12-10,2,VGK,OTT,Vegas Golden Knights,Ottawa Senators,2,5,17,17,REG
+2026020502,2026-12-10,2,BOS,TBL,Boston Bruins,Tampa Bay Lightning,5,1,30,35,REG
+2026020503,2026-12-10,2,PIT,FLA,Pittsburgh Penguins,Florida Panthers,0,2,25,28,REG
+2026020504,2026-12-10,2,CGY,NYI,Calgary Flames,New York Islanders,3,2,24,41,REG
+2026020505,2026-12-10,2,MIN,CBJ,Minnesota Wild,Columbus Blue Jackets,4,7,36,22,REG
+2026020506,2026-12-10,2,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,5,28,33,REG
+2026020507,2026-12-10,2,STL,UTA,St. Louis Blues,Utah Mammoth,1,3,26,24,REG
+2026020508,2026-12-10,2,NSH,VAN,Nashville Predators,Vancouver Canucks,5,1,26,28,REG
