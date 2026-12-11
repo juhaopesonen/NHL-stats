@@ -507,3 +507,4 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020506,2026-12-10,2,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,2,5,28,33,REG
 2026020507,2026-12-10,2,STL,UTA,St. Louis Blues,Utah Mammoth,1,3,26,24,REG
 2026020508,2026-12-10,2,NSH,VAN,Nashville Predators,Vancouver Canucks,5,1,26,28,REG
+2026020509,2026-12-10,2,WSH,SEA,Washington Capitals,Seattle Kraken,6,3,37,12,REG

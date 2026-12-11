@@ -1985,7 +1985,7 @@ date,team,name,conference,division,div_rank,wildcard_rank,gp,w,l,otl,pts,pt_pct,
 2026-12-09,WSH,Washington Capitals,Eastern,Metropolitan,5,5,28,15,13,0,30,0.5357,13,5,5-5-0,W2
 2026-12-10,ANA,Anaheim Ducks,Western,Pacific,3,0,33,15,16,2,32,0.4848,13,-3,4-5-1,W1
 2026-12-10,BOS,Boston Bruins,Eastern,Atlantic,4,1,30,18,11,1,37,0.6167,14,19,5-5-0,W1
-2026-12-10,BUF,Buffalo Sabres,Eastern,Atlantic,6,4,31,13,13,5,31,0.5000,11,-8,5-4-1,L2
+2026-12-10,BUF,Buffalo Sabres,Eastern,Atlantic,6,5,31,13,13,5,31,0.5000,11,-8,5-4-1,L2
 2026-12-10,CAR,Carolina Hurricanes,Eastern,Metropolitan,1,0,30,23,4,3,49,0.8167,21,59,8-1-1,W2
 2026-12-10,CBJ,Columbus Blue Jackets,Eastern,Metropolitan,6,6,29,14,14,1,29,0.5000,8,-10,7-2-1,W5
 2026-12-10,CGY,Calgary Flames,Western,Pacific,6,7,33,14,17,2,30,0.4545,13,-32,4-5-1,W2
@@ -2001,11 +2001,11 @@ date,team,name,conference,division,div_rank,wildcard_rank,gp,w,l,otl,pts,pt_pct,
 2026-12-10,NJD,New Jersey Devils,Eastern,Metropolitan,2,0,32,24,8,0,48,0.7500,18,43,9-1-0,W9
 2026-12-10,NSH,Nashville Predators,Western,Central,4,1,32,16,9,7,39,0.6094,13,10,5-3-2,W1
 2026-12-10,NYI,New York Islanders,Eastern,Metropolitan,3,0,31,14,11,6,34,0.5484,11,1,4-5-1,L1
-2026-12-10,NYR,New York Rangers,Eastern,Metropolitan,4,3,31,15,14,2,32,0.5161,15,-10,3-6-1,L2
+2026-12-10,NYR,New York Rangers,Eastern,Metropolitan,5,4,31,15,14,2,32,0.5161,15,-10,3-6-1,L2
 2026-12-10,OTT,Ottawa Senators,Eastern,Atlantic,1,0,34,22,9,3,47,0.6912,19,21,7-3-0,W4
 2026-12-10,PHI,Philadelphia Flyers,Eastern,Metropolitan,8,9,33,10,17,6,26,0.3939,9,-27,4-6-0,L5
 2026-12-10,PIT,Pittsburgh Penguins,Eastern,Metropolitan,7,8,32,12,18,2,26,0.4062,6,-16,5-5-0,L1
-2026-12-10,SEA,Seattle Kraken,Western,Pacific,4,5,29,14,12,3,31,0.5345,11,-7,4-4-2,OT1
+2026-12-10,SEA,Seattle Kraken,Western,Pacific,4,5,30,14,13,3,31,0.5167,11,-10,4-4-2,L1
 2026-12-10,SJS,San Jose Sharks,Western,Pacific,5,6,35,14,18,3,31,0.4429,6,-42,3-6-1,L1
 2026-12-10,STL,St. Louis Blues,Western,Central,5,2,32,17,12,3,37,0.5781,14,7,6-3-1,L1
 2026-12-10,TBL,Tampa Bay Lightning,Eastern,Atlantic,3,0,30,17,10,3,37,0.6167,15,3,4-5-1,L1
@@ -2014,4 +2014,4 @@ date,team,name,conference,division,div_rank,wildcard_rank,gp,w,l,otl,pts,pt_pct,
 2026-12-10,VAN,Vancouver Canucks,Western,Pacific,8,10,34,6,26,2,14,0.2059,3,-62,1-8-1,L5
 2026-12-10,VGK,Vegas Golden Knights,Western,Pacific,2,0,33,19,8,6,44,0.6667,16,17,6-2-2,L1
 2026-12-10,WPG,Winnipeg Jets,Western,Central,7,4,34,16,13,5,37,0.5441,13,-2,5-4-1,W2
-2026-12-10,WSH,Washington Capitals,Eastern,Metropolitan,5,5,28,15,13,0,30,0.5357,13,5,5-5-0,W2
+2026-12-10,WSH,Washington Capitals,Eastern,Metropolitan,4,3,29,16,13,0,32,0.5517,14,8,6-4-0,W3
