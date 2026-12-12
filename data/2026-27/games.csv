@@ -512,3 +512,6 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020511,2026-12-11,2,CGY,PHI,Calgary Flames,Philadelphia Flyers,0,4,33,33,REG
 2026020512,2026-12-11,2,NYI,CAR,New York Islanders,Carolina Hurricanes,2,3,34,31,OT
 2026020513,2026-12-11,2,LAK,SJS,Los Angeles Kings,San Jose Sharks,2,5,30,38,REG
+2026020514,2026-12-12,2,NJD,BOS,New Jersey Devils,Boston Bruins,5,3,24,20,REG
+2026020515,2026-12-12,2,MTL,CBJ,Montréal Canadiens,Columbus Blue Jackets,5,2,22,27,REG
+2026020517,2026-12-12,2,WPG,MIN,Winnipeg Jets,Minnesota Wild,1,3,22,36,REG
