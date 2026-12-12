@@ -740,9 +740,15 @@
   "title": "NHL-yöraportti 10.12.2026 – 11 ottelua"
  },
  "2026-12-11": {
-  "finns": "ei pelanneita yöllä",
-  "highlights": [],
+  "finns": "5 pelasi, yhteensä 1+1 – Sebastian Aho 1+1",
+  "highlights": [
+   "Tyson Foerster (PHI): teki hattutempun, tehot 3+0; teki 3 maalia vain 0,88 ixG:n laukauksista.",
+   "J.T. Miller (NYR) keräsi 3 pistettä (0+3).",
+   "Will Cuylle (NYR) keräsi 3 pistettä (2+1).",
+   "Jackson Blake (CAR) jatkoi pisteputkensa 9 otteluun (putken aikana 5+5).",
+   "Joseph Woll (PHI) torjui 33/33 ja päästi 2,83 maalia odotettua vähemmän (GSAx)."
+  ],
   "published": "2026-12-11T22:26:30+00:00",
-  "title": "NHL-yöraportti 11.12.2026 – 0 ottelua"
+  "title": "NHL-yöraportti 11.12.2026 – 3 ottelua"
  }
 }
