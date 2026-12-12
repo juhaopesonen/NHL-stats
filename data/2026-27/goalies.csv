@@ -1081,3 +1081,5 @@ game_id,date,player_id,name,team,opp,shots_against,saves,goals_against,decision,
 2026020511,2026-12-11,8482445,Devin Cooley,CGY,PHI,33,29,4,L,True,3600
 2026020512,2026-12-11,8473575,Semyon Varlamov,NYI,CAR,31,28,3,O,True,3629
 2026020512,2026-12-11,8483548,Brandon Bussi,CAR,NYI,34,32,2,W,True,3656
+2026020513,2026-12-11,8475311,Darcy Kuemper,LAK,SJS,37,33,4,L,False,3519
+2026020513,2026-12-11,8477968,Alex Nedeljkovic,SJS,LAK,30,28,2,W,False,3585
