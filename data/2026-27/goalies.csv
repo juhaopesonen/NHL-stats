@@ -1111,3 +1111,5 @@ game_id,date,player_id,name,team,opp,shots_against,saves,goals_against,decision,
 2026020525,2026-12-12,8480947,Kevin Lankinen,VAN,LAK,25,23,2,W,True,3600
 2026020526,2026-12-12,8475831,Philipp Grubauer,SEA,NSH,32,29,3,O,True,3670
 2026020526,2026-12-12,8477424,Juuse Saros,NSH,SEA,26,24,2,W,True,3670
+2026020527,2026-12-13,8480022,Michael DiPietro,BOS,CAR,36,32,4,L,True,3583
+2026020527,2026-12-13,8481611,Pyotr Kochetkov,CAR,BOS,17,16,1,W,True,3600
