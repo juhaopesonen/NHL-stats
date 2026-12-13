@@ -522,3 +522,6 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020521,2026-12-12,2,FLA,DET,Florida Panthers,Detroit Red Wings,5,4,20,39,SO
 2026020522,2026-12-12,2,UTA,CHI,Utah Mammoth,Chicago Blackhawks,7,1,31,19,REG
 2026020523,2026-12-12,2,STL,DAL,St. Louis Blues,Dallas Stars,4,8,23,34,REG
+2026020524,2026-12-12,2,WSH,COL,Washington Capitals,Colorado Avalanche,2,0,30,24,REG
+2026020525,2026-12-12,2,VAN,LAK,Vancouver Canucks,Los Angeles Kings,3,2,32,25,REG
+2026020526,2026-12-12,2,NSH,SEA,Nashville Predators,Seattle Kraken,3,2,32,26,OT

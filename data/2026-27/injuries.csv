@@ -7605,10 +7605,11 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-13,8482747.0,Brennan Othmann,CGY,LW,Injured Reserve,Upper Body,2026-12-26,2026-12-07,https://www.espn.com/nhl/player/_/id/4874733
 2026-12-13,8476456.0,Jonathan Huberdeau,CGY,LW,Injured Reserve,Undisclosed,2026-12-15,2026-12-09,https://www.espn.com/nhl/player/_/id/2562606
 2026-12-13,8480860.0,Kevin Bahl,CGY,D,Injured Reserve,Achilles,2027-09-15,2026-11-08,https://www.espn.com/nhl/player/_/id/4378686
-2026-12-13,8481524.0,Bowen Byram,CHI,D,Injured Reserve,Upper Body,2026-12-18,2026-12-13,https://www.espn.com/nhl/player/_/id/4565225
+2026-12-13,8481524.0,Bowen Byram,CHI,D,Injured Reserve,Upper Body,2026-12-20,2026-12-13,https://www.espn.com/nhl/player/_/id/4565225
 2026-12-13,8484144.0,Connor Bedard,CHI,C,Injured Reserve,Shoulder,2027-03-23,2026-11-24,https://www.espn.com/nhl/player/_/id/5149125
 2026-12-13,8483466.0,Kevin Korchinski,CHI,D,Injured Reserve,Upper Body,2026-12-18,2026-12-08,https://www.espn.com/nhl/player/_/id/5080148
 2026-12-13,8474141.0,Patrick Kane,CHI,RW,Injured Reserve,Lower Body,2026-12-18,2026-12-13,https://www.espn.com/nhl/player/_/id/3735
+2026-12-13,8475754.0,Brock Nelson,COL,C,Day-To-Day,Upper Body,2026-12-14,2026-12-13,https://www.espn.com/nhl/player/_/id/5798
 2026-12-13,8476312.0,Josh Manson,COL,D,Injured Reserve,Ankle,2026-12-27,2026-12-09,https://www.espn.com/nhl/player/_/id/2590829
 2026-12-13,8478406.0,Mackenzie Blackwood,COL,G,Out,Ankle,2026-12-14,2026-12-05,https://www.espn.com/nhl/player/_/id/3904177
 2026-12-13,8477492.0,Nathan MacKinnon,COL,C,Injured Reserve,Lower Body,2026-12-31,2026-12-12,https://www.espn.com/nhl/player/_/id/3041969
@@ -7628,7 +7629,7 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-13,8475786.0,Zach Hyman,EDM,LW,Injured Reserve,Impaired Vision,2026-12-27,2026-12-05,https://www.espn.com/nhl/player/_/id/5509
 2026-12-13,8474189.0,Lars Eller,FLA,C,Out,Undisclosed,2026-12-14,2026-12-12,https://www.espn.com/nhl/player/_/id/3946
 2026-12-13,8479314.0,Matthew Tkachuk,FLA,LW,Day-To-Day,Upper Body,2026-12-14,2026-12-13,https://www.espn.com/nhl/player/_/id/4024854
-2026-12-13,8482124.0,Quinton Byfield,LAK,RW,Out,Undisclosed,2026-12-15,2026-12-13,https://www.espn.com/nhl/player/_/id/4697383
+2026-12-13,8482124.0,Quinton Byfield,LAK,RW,Out,Lower Body,2026-12-15,2026-12-13,https://www.espn.com/nhl/player/_/id/4697383
 2026-12-13,8476463.0,Jonas Brodin,MIN,D,Out,Lower Body,2026-12-15,2026-12-12,https://www.espn.com/nhl/player/_/id/2562600
 2026-12-13,8478864.0,Kirill Kaprizov,MIN,LW,Injured Reserve,Lower Body,2026-12-19,2026-12-12,https://www.espn.com/nhl/player/_/id/3942335
 2026-12-13,8473422.0,Nick Foligno,MIN,LW,Out,Personal,2026-12-15,2026-12-11,https://www.espn.com/nhl/player/_/id/3535
