@@ -1117,3 +1117,5 @@ game_id,date,player_id,name,team,opp,shots_against,saves,goals_against,decision,
 2026020528,2026-12-13,8482982,Jet Greaves,CBJ,NYR,32,30,2,L,True,3514
 2026020529,2026-12-13,8475683,Sergei Bobrovsky,TOR,ANA,33,30,4,L,True,3473
 2026020529,2026-12-13,8478024,Ville Husso,ANA,TOR,23,20,3,W,True,3600
+2026020530,2026-12-13,8476412,Jordan Binnington,STL,TBL,31,25,7,L,True,3600
+2026020530,2026-12-13,8483710,Dennis Hildeby,TBL,STL,18,16,2,W,True,3600

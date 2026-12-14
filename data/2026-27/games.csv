@@ -528,3 +528,4 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020527,2026-12-13,2,BOS,CAR,Boston Bruins,Carolina Hurricanes,1,4,17,36,REG
 2026020528,2026-12-13,2,CBJ,NYR,Columbus Blue Jackets,New York Rangers,1,2,22,32,REG
 2026020529,2026-12-13,2,ANA,TOR,Anaheim Ducks,Toronto Maple Leafs,4,3,33,23,REG
+2026020530,2026-12-13,2,TBL,STL,Tampa Bay Lightning,St. Louis Blues,7,2,31,18,REG
