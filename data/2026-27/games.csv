@@ -526,3 +526,5 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020525,2026-12-12,2,VAN,LAK,Vancouver Canucks,Los Angeles Kings,3,2,32,25,REG
 2026020526,2026-12-12,2,NSH,SEA,Nashville Predators,Seattle Kraken,3,2,32,26,OT
 2026020527,2026-12-13,2,BOS,CAR,Boston Bruins,Carolina Hurricanes,1,4,17,36,REG
+2026020528,2026-12-13,2,CBJ,NYR,Columbus Blue Jackets,New York Rangers,1,2,22,32,REG
+2026020529,2026-12-13,2,ANA,TOR,Anaheim Ducks,Toronto Maple Leafs,4,3,33,23,REG
