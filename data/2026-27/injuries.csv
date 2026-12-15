@@ -7874,7 +7874,7 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-15,8482667.0,William Eklund,OTT,LW,Injured Reserve,Ankle,2026-12-27,2026-12-02,https://www.espn.com/nhl/player/_/id/4874721
 2026-12-15,8478435.0,Dan Vladar,PHI,G,Injured Reserve,Lower Body,2027-01-03,2026-12-07,https://www.espn.com/nhl/player/_/id/3942459
 2026-12-15,8483733.0,Nikita Grebenkin,PHI,RW,Injured Reserve,Back,2027-02-13,2026-10-10,https://www.espn.com/nhl/player/_/id/5188490
-2026-12-15,8485406.0,Porter Martone,PHI,RW,Out,Illness,2026-12-16,2026-12-14,https://www.espn.com/nhl/player/_/id/5291941
+2026-12-15,8485406.0,Porter Martone,PHI,RW,Day-To-Day,Illness,2026-12-16,2026-12-15,https://www.espn.com/nhl/player/_/id/5291941
 2026-12-15,8482475.0,Egor Chinakhov,PIT,RW,Injured Reserve,Lower Body,2026-12-18,2026-11-26,https://www.espn.com/nhl/player/_/id/4697404
 2026-12-15,8481725.0,Elmer Soderblom,PIT,LW,Injured Reserve,Upper Body,2026-12-18,2026-12-04,https://www.espn.com/nhl/player/_/id/5075840
 2026-12-15,8477435.0,Ryan Graves,PIT,D,Injured Reserve,Knee,2027-01-01,2026-09-27,https://www.espn.com/nhl/player/_/id/3042122
@@ -7884,7 +7884,7 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-15,8482713.0,Mackie Samoskevich,SEA,RW,Injured Reserve,Upper Body,2026-12-22,2026-12-10,https://www.espn.com/nhl/player/_/id/4874741
 2026-12-15,8484994.0,Igor Chernyshov,SJS,LW,Injured Reserve,Upper Body,2026-12-19,2026-12-14,https://www.espn.com/nhl/player/_/id/5216907
 2026-12-15,8484200.0,Quentin Musty,SJS,LW,Injured Reserve,Upper Body,2027-01-01,2026-11-15,https://www.espn.com/nhl/player/_/id/5149209
-2026-12-15,8475726.0,Tyler Toffoli,SJS,C,Out,Illness,2026-12-16,2026-12-14,https://www.espn.com/nhl/player/_/id/5550
+2026-12-15,8475726.0,Tyler Toffoli,SJS,C,Day-To-Day,Illness,2026-12-16,2026-12-15,https://www.espn.com/nhl/player/_/id/5550
 2026-12-15,8479346.0,Dillon Dube,STL,C,Injured Reserve,Neck,2027-01-02,2026-12-07,https://www.espn.com/nhl/player/_/id/4063268
 2026-12-15,8476792.0,Torey Krug,STL,D,Injured Reserve,Ankle,2027-07-01,2026-10-13,https://www.espn.com/nhl/player/_/id/2952729
 2026-12-15,8481006.0,Tyler Tucker,STL,D,Injured Reserve,Knee,2026-12-27,2026-12-10,https://www.espn.com/nhl/player/_/id/4587904
