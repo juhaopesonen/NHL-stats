@@ -7842,6 +7842,7 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-15,8480842.0,Filip Hallander,EDM,C,Injured Reserve,Knee,2026-12-17,2026-11-28,https://www.espn.com/nhl/player/_/id/4588331
 2026-12-15,8475883.0,Frederik Andersen,EDM,G,Injured Reserve,Knee,2027-01-30,2026-09-29,https://www.espn.com/nhl/player/_/id/2517899
 2026-12-15,8477406.0,Mattias Janmark,EDM,C,Injured Reserve,Undisclosed,2026-12-27,2026-12-06,https://www.espn.com/nhl/player/_/id/3042085
+2026-12-15,8479365.0,Trent Frederic,EDM,C,Day-To-Day,Undisclosed,2026-12-17,2026-12-15,https://www.espn.com/nhl/player/_/id/4024997
 2026-12-15,8475786.0,Zach Hyman,EDM,LW,Injured Reserve,Impaired Vision,2026-12-27,2026-12-05,https://www.espn.com/nhl/player/_/id/5509
 2026-12-15,8479981.0,Jonah Gadjovich,FLA,LW,Injured Reserve,Neck,2027-01-24,2026-11-19,https://www.espn.com/nhl/player/_/id/4233890
 2026-12-15,8479314.0,Matthew Tkachuk,FLA,LW,Out,Upper Body,2026-12-19,2026-12-14,https://www.espn.com/nhl/player/_/id/4024854
@@ -7849,7 +7850,7 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-15,8478864.0,Kirill Kaprizov,MIN,LW,Injured Reserve,Lower Body,2026-12-19,2026-12-12,https://www.espn.com/nhl/player/_/id/3942335
 2026-12-15,8478508.0,Yakov Trenin,MIN,C,Injured Reserve,Lower Body,2027-02-20,2026-12-12,https://www.espn.com/nhl/player/_/id/3904188
 2026-12-15,8475184.0,Chris Kreider,MTL,LW,Injured Reserve,Lower Body,2027-01-02,2026-12-10,https://www.espn.com/nhl/player/_/id/5833
-2026-12-15,8484984.0,Ivan Demidov,MTL,RW,Day-To-Day,Undisclosed,2026-12-14,2026-12-13,https://www.espn.com/nhl/player/_/id/5216860
+2026-12-15,8484984.0,Ivan Demidov,MTL,RW,Out,Undisclosed,2026-12-18,2026-12-15,https://www.espn.com/nhl/player/_/id/5216860
 2026-12-15,8482087.0,Kaiden Guhle,MTL,D,Injured Reserve,Upper Body,2026-12-22,2026-12-12,https://www.espn.com/nhl/player/_/id/4697399
 2026-12-15,8477488.0,Brett Pesce,NJD,D,Injured Reserve,Neck,2027-01-30,2026-12-11,https://www.espn.com/nhl/player/_/id/3025535
 2026-12-15,8479996.0,Cody Glass,NJD,C,Injured Reserve,Lower Body,2026-12-26,2026-12-11,https://www.espn.com/nhl/player/_/id/4233568

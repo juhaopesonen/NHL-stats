@@ -529,4 +529,6 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020528,2026-12-13,2,CBJ,NYR,Columbus Blue Jackets,New York Rangers,1,2,22,32,REG
 2026020529,2026-12-13,2,ANA,TOR,Anaheim Ducks,Toronto Maple Leafs,4,3,33,23,REG
 2026020530,2026-12-13,2,TBL,STL,Tampa Bay Lightning,St. Louis Blues,7,2,31,18,REG
-2026020531,2026-12-14,2,BUF,OTT,Buffalo Sabres,Ottawa Senators,4,3,18,21,OT
+2026020531,2026-12-14,2,BUF,OTT,Buffalo Sabres,Ottawa Senators,4,3,19,21,OT
+2026020532,2026-12-14,2,FLA,PHI,Florida Panthers,Philadelphia Flyers,3,4,32,19,SO
+2026020533,2026-12-14,2,EDM,MTL,Edmonton Oilers,Montréal Canadiens,1,4,20,20,REG
