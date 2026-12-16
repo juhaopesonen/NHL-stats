@@ -788,9 +788,15 @@
   "title": "NHL-yöraportti 14.12.2026 – 5 ottelua"
  },
  "2026-12-15": {
-  "finns": "ei pelanneita yöllä",
-  "highlights": [],
+  "finns": "9 pelasi, yhteensä 1+4 – Konsta Helenius 0+2, Sebastian Aho 1+0, Aleksander Barkov 0+1, Eetu Luostarinen 0+1",
+  "highlights": [
+   "Logan Stankoven (CAR) keräsi 4 pistettä (1+3).",
+   "Jackson Blake (CAR): jatkoi pisteputkensa 11 otteluun (putken aikana 8+7); keräsi 4 pistettä (2+2).",
+   "Pisteputki jatkui 4 pelaajalla (peliä putkessa): Aleksander Barkov (FLA) 6, Arseny Gritsyuk (NJD) 6, Mika Zibanejad (NYR) 6, Sebastian Aho (CAR) 5.",
+   "Nico Hischier (NJD): 9 ottelun pisteputki katkesi yön peliin.",
+   "K'Andre Miller (CAR) katkaisi 26 ottelun maalittoman jakson."
+  ],
   "published": "2026-12-16T01:34:42+00:00",
-  "title": "NHL-yöraportti 15.12.2026 – 0 ottelua"
+  "title": "NHL-yöraportti 15.12.2026 – 5 ottelua"
  }
 }

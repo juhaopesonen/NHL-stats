@@ -2144,32 +2144,32 @@ date,team,name,conference,division,div_rank,wildcard_rank,gp,w,l,otl,pts,pt_pct,
 2026-12-14,WPG,Winnipeg Jets,Western,Central,7,4,35,16,14,5,37,0.5286,13,-4,4-5-1,L1
 2026-12-14,WSH,Washington Capitals,Eastern,Metropolitan,5,5,30,17,13,0,34,0.5667,15,10,7-3-0,W4
 2026-12-15,ANA,Anaheim Ducks,Western,Pacific,3,0,35,16,16,3,35,0.5000,14,-3,5-3-2,W1
-2026-12-15,BOS,Boston Bruins,Eastern,Atlantic,5,2,32,18,13,1,37,0.5781,14,14,4-6-0,L2
-2026-12-15,BUF,Buffalo Sabres,Eastern,Atlantic,6,4,33,15,13,5,35,0.5303,11,-6,6-3-1,W2
-2026-12-15,CAR,Carolina Hurricanes,Eastern,Metropolitan,1,0,32,25,4,3,53,0.8281,22,63,9-1-0,W4
-2026-12-15,CBJ,Columbus Blue Jackets,Eastern,Metropolitan,7,7,31,14,16,1,29,0.4677,8,-14,5-4-1,L2
-2026-12-15,CGY,Calgary Flames,Western,Pacific,6,7,34,14,18,2,30,0.4412,13,-36,4-6-0,L1
+2026-12-15,BOS,Boston Bruins,Eastern,Atlantic,5,2,33,19,13,1,39,0.5909,14,15,4-6-0,W1
+2026-12-15,BUF,Buffalo Sabres,Eastern,Atlantic,6,3,34,16,13,5,37,0.5441,11,-5,6-3-1,W3
+2026-12-15,CAR,Carolina Hurricanes,Eastern,Metropolitan,1,0,33,26,4,3,55,0.8333,23,69,9-1-0,W5
+2026-12-15,CBJ,Columbus Blue Jackets,Eastern,Metropolitan,8,8,32,14,17,1,29,0.4531,8,-20,5-4-1,L3
+2026-12-15,CGY,Calgary Flames,Western,Pacific,6,7,35,14,18,3,31,0.4429,13,-37,4-5-1,OT1
 2026-12-15,CHI,Chicago Blackhawks,Western,Central,8,9,34,12,20,2,26,0.3824,9,-49,4-6-0,L6
 2026-12-15,COL,Colorado Avalanche,Western,Central,2,0,33,20,9,4,44,0.6667,17,35,7-2-1,OT1
 2026-12-15,DAL,Dallas Stars,Western,Central,3,0,31,20,9,2,42,0.6774,14,19,7-3-0,W3
 2026-12-15,DET,Detroit Red Wings,Eastern,Atlantic,8,10,32,10,17,5,25,0.3906,8,-23,2-6-2,OT2
 2026-12-15,EDM,Edmonton Oilers,Western,Pacific,1,0,36,24,8,4,52,0.7222,18,30,7-3-0,L1
-2026-12-15,FLA,Florida Panthers,Eastern,Atlantic,2,0,34,20,10,4,44,0.6471,17,15,7-2-1,OT1
+2026-12-15,FLA,Florida Panthers,Eastern,Atlantic,2,0,35,20,10,5,45,0.6429,17,14,6-2-2,OT2
 2026-12-15,LAK,Los Angeles Kings,Western,Pacific,7,8,30,13,15,2,28,0.4667,9,-7,6-4-0,L2
 2026-12-15,MIN,Minnesota Wild,Western,Central,1,0,35,22,7,6,50,0.7143,20,33,5-4-1,W1
 2026-12-15,MTL,Montréal Canadiens,Eastern,Atlantic,4,1,35,17,12,6,40,0.5714,12,-3,3-5-2,W2
-2026-12-15,NJD,New Jersey Devils,Eastern,Metropolitan,2,0,33,25,8,0,50,0.7576,19,45,10-0-0,W10
+2026-12-15,NJD,New Jersey Devils,Eastern,Metropolitan,2,0,34,25,9,0,50,0.7353,19,44,9-1-0,L1
 2026-12-15,NSH,Nashville Predators,Western,Central,4,1,33,17,9,7,41,0.6212,13,11,5-3-2,W2
-2026-12-15,NYI,New York Islanders,Eastern,Metropolitan,4,3,32,14,11,7,35,0.5469,11,0,3-5-2,OT1
-2026-12-15,NYR,New York Rangers,Eastern,Metropolitan,3,0,33,17,14,2,36,0.5455,16,-8,4-5-1,W2
+2026-12-15,NYI,New York Islanders,Eastern,Metropolitan,4,4,32,14,11,7,35,0.5469,11,0,3-5-2,OT1
+2026-12-15,NYR,New York Rangers,Eastern,Metropolitan,3,0,34,18,14,2,38,0.5588,17,-7,5-4-1,W3
 2026-12-15,OTT,Ottawa Senators,Eastern,Atlantic,1,0,36,22,9,5,49,0.6806,19,19,6-2-2,OT2
-2026-12-15,PHI,Philadelphia Flyers,Eastern,Metropolitan,6,6,35,12,17,6,30,0.4286,10,-22,4-6-0,W2
-2026-12-15,PIT,Pittsburgh Penguins,Eastern,Metropolitan,8,9,33,13,18,2,28,0.4242,6,-15,6-4-0,W1
+2026-12-15,PHI,Philadelphia Flyers,Eastern,Metropolitan,7,7,35,12,17,6,30,0.4286,10,-22,4-6-0,W2
+2026-12-15,PIT,Pittsburgh Penguins,Eastern,Metropolitan,6,6,34,14,18,2,30,0.4412,7,-11,7-3-0,W2
 2026-12-15,SEA,Seattle Kraken,Western,Pacific,5,6,31,14,13,4,32,0.5161,11,-11,3-4-3,OT1
 2026-12-15,SJS,San Jose Sharks,Western,Pacific,4,5,37,16,18,3,35,0.4730,8,-36,5-4-1,W2
 2026-12-15,STL,St. Louis Blues,Western,Central,6,3,34,17,14,3,37,0.5441,14,-2,4-5-1,L3
-2026-12-15,TBL,Tampa Bay Lightning,Eastern,Atlantic,3,0,32,18,10,4,40,0.6250,16,7,3-5-2,W1
-2026-12-15,TOR,Toronto Maple Leafs,Eastern,Atlantic,7,8,34,12,17,5,29,0.4265,10,-13,4-4-2,L1
+2026-12-15,TBL,Tampa Bay Lightning,Eastern,Atlantic,3,0,33,18,11,4,40,0.6061,16,3,3-5-2,L1
+2026-12-15,TOR,Toronto Maple Leafs,Eastern,Atlantic,7,9,34,12,17,5,29,0.4265,10,-13,4-4-2,L1
 2026-12-15,UTA,Utah Mammoth,Western,Central,5,2,35,19,13,3,41,0.5857,13,-1,7-3-0,W3
 2026-12-15,VAN,Vancouver Canucks,Western,Pacific,8,10,36,7,27,2,16,0.2222,4,-64,1-8-1,L1
 2026-12-15,VGK,Vegas Golden Knights,Western,Pacific,2,0,34,19,8,7,45,0.6618,16,16,6-2-2,OT1
