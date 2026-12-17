@@ -545,3 +545,7 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020544,2026-12-15,2,TOR,MIN,Toronto Maple Leafs,Minnesota Wild,2,3,14,44,OT
 2026020545,2026-12-15,2,NYI,UTA,New York Islanders,Utah Mammoth,3,2,27,29,OT
 2026020546,2026-12-15,2,WSH,DAL,Washington Capitals,Dallas Stars,3,1,22,24,REG
+2026020547,2026-12-16,2,NYR,PHI,New York Rangers,Philadelphia Flyers,2,4,27,30,REG
+2026020548,2026-12-16,2,NYI,COL,New York Islanders,Colorado Avalanche,3,5,32,42,REG
+2026020549,2026-12-16,2,VAN,ANA,Vancouver Canucks,Anaheim Ducks,2,4,19,30,REG
+2026020550,2026-12-16,2,SJS,VGK,San Jose Sharks,Vegas Golden Knights,4,3,18,33,SO
