@@ -557,3 +557,11 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020556,2026-12-17,2,SEA,CBJ,Seattle Kraken,Columbus Blue Jackets,3,4,26,37,OT
 2026020557,2026-12-17,2,DAL,EDM,Dallas Stars,Edmonton Oilers,1,5,22,27,REG
 2026020558,2026-12-17,2,CAR,UTA,Carolina Hurricanes,Utah Mammoth,0,1,29,28,REG
+2026020559,2026-12-18,2,MTL,BUF,Montréal Canadiens,Buffalo Sabres,3,4,26,34,OT
+2026020560,2026-12-18,2,CHI,OTT,Chicago Blackhawks,Ottawa Senators,5,1,30,23,REG
+2026020561,2026-12-18,2,NSH,NYR,Nashville Predators,New York Rangers,5,1,23,19,REG
+2026020562,2026-12-18,2,DET,PHI,Detroit Red Wings,Philadelphia Flyers,2,5,30,21,REG
+2026020563,2026-12-18,2,SEA,PIT,Seattle Kraken,Pittsburgh Penguins,4,5,34,40,OT
+2026020564,2026-12-18,2,ANA,MIN,Anaheim Ducks,Minnesota Wild,2,3,22,25,REG
+2026020565,2026-12-18,2,CAR,COL,Carolina Hurricanes,Colorado Avalanche,4,3,34,35,OT
+2026020566,2026-12-18,2,NYI,VGK,New York Islanders,Vegas Golden Knights,3,2,30,38,OT
