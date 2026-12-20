@@ -6,7 +6,14 @@
   <atom:link href="https://juhaopesonen.github.io/NHL-stats/feed.xml" rel="self" type="application/rss+xml"/>
   <description>NHL:n yön otteluiden syvädata ja nostot suomeksi: xG, putket, suomalaiset ja loukkaantumiset.</description>
   <language>fi</language>
-  <lastBuildDate>Sat, 19 Dec 2026 17:08:29 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 09:36:00 +0000</lastBuildDate>
+  <item>
+    <title>NHL-yöraportti 19.12.2026 – 9 ottelua</title>
+    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-19.html</link>
+    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-19.html</guid>
+    <pubDate>Sun, 20 Dec 2026 09:36:00 +0000</pubDate>
+    <description>&lt;p&gt;Ottelut lauantai 19.12.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Alex Laferriere (LAK): teki hattutempun, tehot 3+0; teki 3 maalia vain 0,66 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Connor McDavid (EDM): jatkoi pisteputkensa 14 otteluun (putken aikana 12+13); on tehnyt maalin 3 ottelussa peräkkäin (yhteensä 4 maalia).&lt;/li&gt;&lt;li&gt;Macklin Celebrini (SJS) jatkoi pisteputkensa 12 otteluun (putken aikana 5+16).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 7 pelaajalla (peliä putkessa): Aleksander Barkov (FLA) 7, Jason Robertson (DAL) 7, Will Smith (SJS) 7, Dylan Larkin (MTL) 6, Juraj Slafkovský (MTL) 6, Evan Bouchard (EDM) 5, Oliver Kapanen (MTL) 5.&lt;/li&gt;&lt;li&gt;Dennis Hildeby (TBL) torjui 33/34 ja päästi 3,52 maalia odotettua vähemmän (GSAx).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 18 pelasi, yhteensä 1+2 – Aleksanteri Kaskimaki 1+0, Aleksander Barkov 0+1, Roope Hintz 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-19.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>NHL-yöraportti 18.12.2026 – 8 ottelua</title>
     <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-18.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-20.html</guid>
     <pubDate>Sat, 21 Nov 2026 13:43:07 +0000</pubDate>
     <description>&lt;p&gt;Ottelut perjantai 20.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: ei pelanneita yöllä&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-20.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>NHL-yöraportti 19.11.2026 – 12 ottelua</title>
-    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-19.html</link>
-    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-19.html</guid>
-    <pubDate>Fri, 20 Nov 2026 05:43:54 +0000</pubDate>
-    <description>&lt;p&gt;Ottelut torstai 19.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Berkly Catton (SEA): teki hattutempun, tehot 3+0; teki 3 maalia vain 0,79 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Frank Nazar (CHI) on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 6 maalia).&lt;/li&gt;&lt;li&gt;Kirill Kaprizov (MIN): jatkoi pisteputkensa 13 otteluun (putken aikana 7+19); keräsi 3 pistettä (1+2).&lt;/li&gt;&lt;li&gt;Quinn Hughes (MIN): jatkoi pisteputkensa 13 otteluun (putken aikana 6+15); pelasi yöllä 23.42 – nyt päivittäinen arvio, vamma: ylävartalo, arvioitu paluu 21.11. (n. 1 pv).&lt;/li&gt;&lt;li&gt;Connor McDavid (EDM): 23 ottelun pisteputki katkesi yön peliin.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 21 pelasi, yhteensä 2+2 – Erik Haula 1+0, Miro Heiskanen 1+0, Joel Armia 0+1, Mikko Rantanen 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-19.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
