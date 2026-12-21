@@ -6,7 +6,14 @@
   <atom:link href="https://juhaopesonen.github.io/NHL-stats/feed.xml" rel="self" type="application/rss+xml"/>
   <description>NHL:n yön otteluiden syvädata ja nostot suomeksi: xG, putket, suomalaiset ja loukkaantumiset.</description>
   <language>fi</language>
-  <lastBuildDate>Sun, 20 Dec 2026 17:21:41 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 08:31:34 +0000</lastBuildDate>
+  <item>
+    <title>NHL-yöraportti 20.12.2026 – 9 ottelua</title>
+    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-20.html</link>
+    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-20.html</guid>
+    <pubDate>Mon, 21 Dec 2026 08:31:34 +0000</pubDate>
+    <description>&lt;p&gt;Ottelut sunnuntai 20.12.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Christian Dvorak (PHI) on tehnyt maalin 3 ottelussa peräkkäin (yhteensä 3 maalia).&lt;/li&gt;&lt;li&gt;Connor McDavid (EDM): jatkoi pisteputkensa 15 otteluun (putken aikana 13+14); on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 5 maalia).&lt;/li&gt;&lt;li&gt;Jason Robertson (DAL) jatkoi pisteputkensa 8 otteluun (putken aikana 4+7).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 4 pelaajalla (peliä putkessa): Alexis Lafrenière (NYR) 6, Evan Bouchard (EDM) 6, Rasmus Dahlin (BUF) 6, Leo Carlsson (ANA) 5.&lt;/li&gt;&lt;li&gt;Devon Levi (EDM) torjui 34/36 ja päästi 2,84 maalia odotettua vähemmän (GSAx).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 19 pelasi, yhteensä 2+3 – Mikael Granlund 1+0, Kasperi Kapanen 1+0, Teuvo Teravainen 0+1, Erik Haula 0+1, Kaapo Kakko 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-20.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>NHL-yöraportti 19.12.2026 – 9 ottelua</title>
     <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-19.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-21.html</guid>
     <pubDate>Sun, 22 Nov 2026 07:01:34 +0000</pubDate>
     <description>&lt;p&gt;Ottelut lauantai 21.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Elias Lindholm (BOS): teki hattutempun, tehot 4+1; teki 4 maalia vain 1,08 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Sam Bennett (FLA): teki hattutempun, tehot 3+1; teki 3 maalia vain 0,47 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Kirill Kaprizov (MIN) jatkoi pisteputkensa 14 otteluun (putken aikana 7+21).&lt;/li&gt;&lt;li&gt;Brock Boeser (VAN): jatkoi pisteputkensa 10 otteluun (putken aikana 4+11); keräsi 3 pistettä (0+3).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 5 pelaajalla (peliä putkessa): Simon Holmstrom (NYI) 7, Frank Nazar (CHI) 5, Kent Johnson (CBJ) 5, Ryan Leonard (WSH) 5, Steven Stamkos (NSH) 5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 20 pelasi, yhteensä 3+7 – Sebastian Aho 1+2, Kaapo Kakko 1+1, Rasmus Ristolainen 1+0, Eetu Luostarinen 0+1, Matias Maccelli 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-21.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>NHL-yöraportti 20.11.2026 – 0 ottelua</title>
-    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-20.html</link>
-    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-20.html</guid>
-    <pubDate>Sat, 21 Nov 2026 13:43:07 +0000</pubDate>
-    <description>&lt;p&gt;Ottelut perjantai 20.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: ei pelanneita yöllä&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-20.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

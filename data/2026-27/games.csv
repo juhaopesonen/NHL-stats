@@ -574,3 +574,12 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020573,2026-12-19,2,MTL,MIN,Montréal Canadiens,Minnesota Wild,4,3,20,45,OT
 2026020574,2026-12-19,2,DAL,WPG,Dallas Stars,Winnipeg Jets,2,4,32,28,REG
 2026020575,2026-12-19,2,SJS,VAN,San Jose Sharks,Vancouver Canucks,2,1,21,28,REG
+2026020576,2026-12-20,2,PHI,BOS,Philadelphia Flyers,Boston Bruins,4,1,30,24,REG
+2026020577,2026-12-20,2,OTT,CHI,Ottawa Senators,Chicago Blackhawks,5,2,28,29,REG
+2026020578,2026-12-20,2,TBL,DET,Tampa Bay Lightning,Detroit Red Wings,1,4,23,28,REG
+2026020579,2026-12-20,2,LAK,BUF,Los Angeles Kings,Buffalo Sabres,2,5,28,31,REG
+2026020580,2026-12-20,2,DAL,WPG,Dallas Stars,Winnipeg Jets,5,3,38,26,REG
+2026020581,2026-12-20,2,NSH,NJD,Nashville Predators,New Jersey Devils,3,2,29,21,REG
+2026020582,2026-12-20,2,NYR,NYI,New York Rangers,New York Islanders,3,4,27,30,OT
+2026020583,2026-12-20,2,ANA,EDM,Anaheim Ducks,Edmonton Oilers,2,3,36,23,REG
+2026020584,2026-12-20,2,SEA,COL,Seattle Kraken,Colorado Avalanche,4,5,31,33,OT
