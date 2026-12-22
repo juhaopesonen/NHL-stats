@@ -583,3 +583,8 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020582,2026-12-20,2,NYR,NYI,New York Rangers,New York Islanders,3,4,27,30,OT
 2026020583,2026-12-20,2,ANA,EDM,Anaheim Ducks,Edmonton Oilers,2,3,36,23,REG
 2026020584,2026-12-20,2,SEA,COL,Seattle Kraken,Colorado Avalanche,4,5,31,33,OT
+2026020585,2026-12-21,2,WSH,TOR,Washington Capitals,Toronto Maple Leafs,3,0,34,24,REG
+2026020586,2026-12-21,2,STL,FLA,St. Louis Blues,Florida Panthers,7,5,28,39,REG
+2026020587,2026-12-21,2,CBJ,PHI,Columbus Blue Jackets,Philadelphia Flyers,4,3,29,20,OT
+2026020588,2026-12-21,2,UTA,VAN,Utah Mammoth,Vancouver Canucks,1,5,32,21,REG
+2026020589,2026-12-21,2,CAR,VGK,Carolina Hurricanes,Vegas Golden Knights,1,4,35,25,REG
