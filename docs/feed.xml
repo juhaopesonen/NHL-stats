@@ -6,7 +6,14 @@
   <atom:link href="https://juhaopesonen.github.io/NHL-stats/feed.xml" rel="self" type="application/rss+xml"/>
   <description>NHL:n yön otteluiden syvädata ja nostot suomeksi: xG, putket, suomalaiset ja loukkaantumiset.</description>
   <language>fi</language>
-  <lastBuildDate>Tue, 22 Dec 2026 19:22:49 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 07:54:30 +0000</lastBuildDate>
+  <item>
+    <title>NHL-yöraportti 22.12.2026 – 11 ottelua</title>
+    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-22.html</link>
+    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-22.html</guid>
+    <pubDate>Wed, 23 Dec 2026 07:54:30 +0000</pubDate>
+    <description>&lt;p&gt;Ottelut tiistai 22.12.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Adrian Kempe (LAK) teki hattutempun, tehot 3+2.&lt;/li&gt;&lt;li&gt;Macklin Celebrini (SJS) jatkoi pisteputkensa 13 otteluun (putken aikana 6+17).&lt;/li&gt;&lt;li&gt;Jason Robertson (DAL): jatkoi pisteputkensa 9 otteluun (putken aikana 5+7); pelasi yöllä 5.40 – nyt päivittäinen arvio, vamma: alavartalo, arvioitu paluu 27.12. (n. 4 pv).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 7 pelaajalla (peliä putkessa): Alexis Lafrenière (NYR) 7, Dylan Larkin (MTL) 7, Rasmus Dahlin (BUF) 7, Leo Carlsson (ANA) 6, Oliver Kapanen (MTL) 6, Matthew Schaefer (NYI) 5, Quinn Hughes (MIN) 5.&lt;/li&gt;&lt;li&gt;Joel Hofer (STL) torjui 29/30 ja päästi 3,18 maalia odotettua vähemmän (GSAx).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 19 pelasi, yhteensä 2+5 – Erik Haula 0+2, Joel Kiviranta 1+0, Joel Armia 1+0, Aleksanteri Kaskimaki 0+1, Ville Koivunen 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-22.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>NHL-yöraportti 21.12.2026 – 5 ottelua</title>
     <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-21.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-23.html</guid>
     <pubDate>Mon, 23 Nov 2026 23:57:16 +0000</pubDate>
     <description>&lt;p&gt;Ottelut maanantai 23.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gabriel Vilardi (WPG): teki hattutempun, tehot 3+0; teki 3 maalia vain 1,32 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Timo Meier (NJD): on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 4 maalia); jatkoi pisteputkensa 5 otteluun (putken aikana 4+2).&lt;/li&gt;&lt;li&gt;Kirill Kaprizov (MIN): jatkoi pisteputkensa 15 otteluun (putken aikana 8+24); keräsi 4 pistettä (1+3).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 1 pelaajalla (peliä putkessa): Zach Werenski (CBJ) 5.&lt;/li&gt;&lt;li&gt;Kyle Palmieri (NYI) pelasi yöllä 8.12 – nyt päivittäinen arvio, vamma: alavartalo, arvioitu paluu 25.11. (n. 1 pv).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 8 pelasi, yhteensä 2+2 – Mikael Pyyhtia 1+0, Kaapo Kakko 1+0, Erik Haula 0+1, Joel Armia 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-23.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>NHL-yöraportti 22.11.2026 – 5 ottelua</title>
-    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-22.html</link>
-    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-22.html</guid>
-    <pubDate>Mon, 23 Nov 2026 14:40:43 +0000</pubDate>
-    <description>&lt;p&gt;Ottelut sunnuntai 22.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Roman Kantserov (CHI): teki hattutempun, tehot 3+1; teki 3 maalia vain 0,57 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Tage Thompson (BUF) on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 5 maalia).&lt;/li&gt;&lt;li&gt;Brock Boeser (VAN) jatkoi pisteputkensa 11 otteluun (putken aikana 4+12).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 3 pelaajalla (peliä putkessa): Frank Nazar (CHI) 6, Patrick Kane (CHI) 5, Wyatt Johnston (DAL) 5.&lt;/li&gt;&lt;li&gt;Jake Oettinger (DAL) torjui 33/33 ja päästi 3,26 maalia odotettua vähemmän (GSAx).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 15 pelasi, yhteensä 2+3 – Kasperi Kapanen 1+1, Joel Kiviranta 1+0, Sebastian Aho 0+1, Mikko Rantanen 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-22.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
