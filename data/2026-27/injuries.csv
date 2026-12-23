@@ -8673,7 +8673,7 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-22,8479345.0,Jakob Chychrun,WSH,D,Injured Reserve,Upper Body,2026-12-26,2026-11-30,https://www.espn.com/nhl/player/_/id/4024950
 2026-12-23,8482408.0,Jeff Malott,ANA,LW,Injured Reserve,Lower Body,2026-12-27,2026-12-17,https://www.espn.com/nhl/player/_/id/4895214
 2026-12-23,8485512.0,Tim Washe,ANA,C,Injured Reserve,Hamstring,2026-12-27,2026-12-09,https://www.espn.com/nhl/player/_/id/4996085
-2026-12-23,8478873.0,Troy Terry,ANA,RW,Day-To-Day,Lower Body,2026-12-27,2026-12-23,https://www.espn.com/nhl/player/_/id/3942905
+2026-12-23,8478873.0,Troy Terry,ANA,RW,Out,Lower Body,2027-01-03,2026-12-23,https://www.espn.com/nhl/player/_/id/3942905
 2026-12-23,8477496.0,Elias Lindholm,BOS,C,Injured Reserve,Wrist,2027-04-01,2026-12-01,https://www.espn.com/nhl/player/_/id/3041994
 2026-12-23,8476854.0,Hampus Lindholm,BOS,D,Injured Reserve,Upper Body,2027-01-01,2026-12-17,https://www.espn.com/nhl/player/_/id/2968818
 2026-12-23,8477507.0,Nikita Zadorov,BOS,D,Injured Reserve,Forearm,2027-02-13,2026-12-12,https://www.espn.com/nhl/player/_/id/3042021
@@ -8691,10 +8691,10 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-23,8481524.0,Bowen Byram,CHI,D,Injured Reserve,Upper Body,2026-12-27,2026-12-19,https://www.espn.com/nhl/player/_/id/4565225
 2026-12-23,8484144.0,Connor Bedard,CHI,C,Injured Reserve,Shoulder,2027-03-23,2026-11-24,https://www.espn.com/nhl/player/_/id/5149125
 2026-12-23,8474141.0,Patrick Kane,CHI,RW,Injured Reserve,Lower Body,2026-12-27,2026-12-19,https://www.espn.com/nhl/player/_/id/3735
-2026-12-23,8481519.0,Spencer Knight,CHI,G,Out,Illness,2026-12-27,2026-12-20,https://www.espn.com/nhl/player/_/id/4565234
+2026-12-23,8481519.0,Spencer Knight,CHI,G,Day-To-Day,Illness,2026-12-27,2026-12-23,https://www.espn.com/nhl/player/_/id/4565234
 2026-12-23,8476312.0,Josh Manson,COL,D,Injured Reserve,Ankle,2026-12-31,2026-12-09,https://www.espn.com/nhl/player/_/id/2590829
 2026-12-23,8481186.0,Logan O'Connor,COL,RW,Out,Upper Body,2026-12-27,2026-12-16,https://www.espn.com/nhl/player/_/id/3988782
-2026-12-23,8478406.0,Mackenzie Blackwood,COL,G,Out,Ankle,2027-01-02,2026-12-18,https://www.espn.com/nhl/player/_/id/3904177
+2026-12-23,8478406.0,Mackenzie Blackwood,COL,G,Out,Ankle,2027-01-16,2026-12-18,https://www.espn.com/nhl/player/_/id/3904177
 2026-12-23,8481529.0,Trent Miner,COL,G,Out,Lower Body,2027-09-15,2026-12-17,https://www.espn.com/nhl/player/_/id/4587836
 2026-12-23,8480027.0,Jason Robertson,DAL,LW,Day-To-Day,Lower Body,2026-12-27,2026-12-23,https://www.espn.com/nhl/player/_/id/4233875
 2026-12-23,8475168.0,Matt Duchene,DAL,C,Injured Reserve,Abdomen,2027-01-12,2026-12-07,https://www.espn.com/nhl/player/_/id/5161
@@ -8720,7 +8720,7 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-23,8477500.0,Bo Horvat,NYI,C,Injured Reserve,Lower Body,2027-01-20,2026-12-21,https://www.espn.com/nhl/player/_/id/3042002
 2026-12-23,8478009.0,Ilya Sorokin,NYI,G,Day-To-Day,Lower Body,2026-12-26,2026-12-23,https://www.espn.com/nhl/player/_/id/3151981
 2026-12-23,8475151.0,Kyle Palmieri,NYI,C,Injured Reserve,Knee,2027-09-15,2026-11-27,https://www.espn.com/nhl/player/_/id/5517
-2026-12-23,8482070.0,Mitchell Chaffee,NYI,RW,Out,Lower Body,2026-12-30,2026-12-21,https://www.espn.com/nhl/player/_/id/4419646
+2026-12-23,8482070.0,Mitchell Chaffee,NYI,RW,Out,Lower Body,2027-01-02,2026-12-21,https://www.espn.com/nhl/player/_/id/4419646
 2026-12-23,8477506.0,Ryan Pulock,NYI,D,Injured Reserve,Shoulder,2026-12-30,2026-12-19,https://www.espn.com/nhl/player/_/id/3042019
 2026-12-23,8483685.0,Aidan Thompson,NYR,C,Injured Reserve,Undisclosed,2026-12-31,2026-09-29,https://www.espn.com/nhl/player/_/id/5136624
 2026-12-23,8485957.0,Alberts Smits,NYR,D,Injured Reserve,Upper Body,2027-01-30,2026-11-21,https://www.espn.com/nhl/player/_/id/5334662
@@ -8751,16 +8751,15 @@ snapshot,player_id,name,team,position,status,injury,return_date,updated,espn_url
 2026-12-23,8482929.0,Emil Lilleberg,TBL,D,Injured Reserve,Lower Body,2027-01-26,2026-12-07,https://www.espn.com/nhl/player/_/id/5146599
 2026-12-23,8480995.0,Pontus Holmberg,TBL,RW,Injured Reserve,Lower Body,2026-12-26,2026-11-27,https://www.espn.com/nhl/player/_/id/4588205
 2026-12-23,8476826.0,Yanni Gourde,TBL,C,Out,Lower Body,2026-12-28,2026-12-19,https://www.espn.com/nhl/player/_/id/3094261
-2026-12-23,8481570.0,Cade Webber,TOR,D,Injured Reserve,Elbow,2026-12-26,2026-09-29,https://www.espn.com/nhl/player/_/id/4781709
 2026-12-23,8475690.0,Chris Tanev,TOR,D,Injured Reserve,Lower Body,2026-12-26,2026-12-19,https://www.espn.com/nhl/player/_/id/5592
 2026-12-23,8478007.0,Elvis Merzlikins,TOR,G,Injured Reserve,Shoulder,2027-04-03,2026-09-29,https://www.espn.com/nhl/player/_/id/3151038
-2026-12-23,8483546.0,Marshall Rifai,TOR,D,Injured Reserve,Lower Body,2026-12-29,2026-10-23,https://www.espn.com/nhl/player/_/id/4419778
-2026-12-23,8482174.0,William Villeneuve,TOR,D,Injured Reserve,Knee,2026-12-30,2026-09-29,https://www.espn.com/nhl/player/_/id/4697767
+2026-12-23,8483546.0,Marshall Rifai,TOR,D,Injured Reserve,Lower Body,2027-01-02,2026-10-23,https://www.espn.com/nhl/player/_/id/4419778
+2026-12-23,8482174.0,William Villeneuve,TOR,D,Injured Reserve,Knee,2027-01-04,2026-09-29,https://www.espn.com/nhl/player/_/id/4697767
 2026-12-23,8483472.0,Maveric Lamoureux,UTA,D,Injured Reserve,Shoulder,2027-02-12,2026-09-28,https://www.espn.com/nhl/player/_/id/5080177
 2026-12-23,8479619.0,Michael Carcone,UTA,LW,Injured Reserve,Upper Body,2027-03-21,2026-11-25,https://www.espn.com/nhl/player/_/id/4031645
-2026-12-23,8483678.0,Elias Pettersson,VAN,C,Out,Upper Body,2027-01-05,2026-12-22,https://www.espn.com/nhl/player/_/id/4233566
+2026-12-23,8483678.0,Elias Pettersson,VAN,C,Out,Upper Body,2027-01-16,2026-12-22,https://www.espn.com/nhl/player/_/id/4233566
 2026-12-23,8480078.0,Filip Chytil,VAN,C,Injured Reserve,Upper Body,2026-12-26,2026-12-03,https://www.espn.com/nhl/player/_/id/4233643
-2026-12-23,8478465.0,Guillaume Brisebois,VAN,D,Injured Reserve,Undisclosed,2026-12-26,2026-11-13,https://www.espn.com/nhl/player/_/id/3942866
+2026-12-23,8478465.0,Guillaume Brisebois,VAN,D,Injured Reserve,Undisclosed,2027-01-18,2026-11-13,https://www.espn.com/nhl/player/_/id/3942866
 2026-12-23,8478498.0,Jake DeBrusk,VAN,LW,Injured Reserve,Upper Body,2027-01-09,2026-12-19,https://www.espn.com/nhl/player/_/id/3900240
 2026-12-23,8476907.0,Mackenzie MacEachern,VAN,LW,Injured Reserve,Undisclosed,2026-12-30,2026-09-29,https://www.espn.com/nhl/player/_/id/3069342
 2026-12-23,8484798.0,Zeev Buium,VAN,D,Injured Reserve,Lower Body,2027-01-02,2026-12-07,https://www.espn.com/nhl/player/_/id/5206642
