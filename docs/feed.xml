@@ -6,7 +6,14 @@
   <atom:link href="https://juhaopesonen.github.io/NHL-stats/feed.xml" rel="self" type="application/rss+xml"/>
   <description>NHL:n yön otteluiden syvädata ja nostot suomeksi: xG, putket, suomalaiset ja loukkaantumiset.</description>
   <language>fi</language>
-  <lastBuildDate>Thu, 24 Dec 2026 18:48:42 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:38:33 +0000</lastBuildDate>
+  <item>
+    <title>NHL-yöraportti 24.12.2026 – 0 ottelua</title>
+    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-24.html</link>
+    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-24.html</guid>
+    <pubDate>Fri, 25 Dec 2026 12:38:33 +0000</pubDate>
+    <description>&lt;p&gt;Ottelut torstai 24.12.2026.&lt;/p&gt;&lt;ul&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: ei pelanneita yöllä&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-24.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>NHL-yöraportti 23.12.2026 – 0 ottelua</title>
     <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-23.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-25.html</guid>
     <pubDate>Thu, 26 Nov 2026 05:57:02 +0000</pubDate>
     <description>&lt;p&gt;Ottelut keskiviikko 25.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Alex Tuch (WSH): on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 4 maalia); keräsi 3 pistettä (1+2).&lt;/li&gt;&lt;li&gt;Jack Quinn (BUF) on tehnyt maalin 4 ottelussa peräkkäin (yhteensä 5 maalia).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 9 pelaajalla (peliä putkessa): Patrick Kane (CHI) 6, Ryan Leonard (WSH) 6, Wyatt Johnston (DAL) 6, Logan Cooley (UTA) 5, Robert Thomas (STL) 5, Simon Nemec (CGY) 5, Tage Thompson (BUF) 5, Vincent Trocheck (UTA) 5, Zach Benson (BUF) 5.&lt;/li&gt;&lt;li&gt;Daniil Tarasov (DET) torjui 25/26 ja päästi 2,42 maalia odotettua vähemmän (GSAx).&lt;/li&gt;&lt;li&gt;Kirill Kaprizov (MIN): 15 ottelun pisteputki katkesi yön peliin.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 28 pelasi, yhteensä 6+7 – Mikael Granlund 0+3, Niko Mikkola 1+1, Anton Lundell 1+1, Artturi Lehkonen 1+1, Aleksander Barkov 1+0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-25.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>NHL-yöraportti 24.11.2026 – 1 ottelua</title>
-    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-24.html</link>
-    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-24.html</guid>
-    <pubDate>Tue, 24 Nov 2026 22:29:57 +0000</pubDate>
-    <description>&lt;p&gt;Ottelut tiistai 24.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Jack Eichel (VGK): jatkoi pisteputkensa 5 otteluun (putken aikana 2+5); teki 2 maalia vain 0,16 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 1 pelaajalla (peliä putkessa): Vasily Podkolzin (EDM) 6.&lt;/li&gt;&lt;li&gt;Filip Hallander (EDM) pelasi yöllä 3.06 – nyt päivittäinen arvio, vamma: alavartalo, arvioitu paluu 27.11. (n. 2 pv).&lt;/li&gt;&lt;li&gt;Marc Gatcomb (VGK) pelasi yöllä 7.20 – nyt päivittäinen arvio, vamma: kasvot, arvioitu paluu 27.11. (n. 2 pv).&lt;/li&gt;&lt;li&gt;Nic Dowd (VGK) katkaisi 25 ottelun maalittoman jakson.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 1 pelasi, yhteensä 0+1 – Kasperi Kapanen 0+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-24.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
