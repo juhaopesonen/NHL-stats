@@ -617,3 +617,4 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020616,2026-12-27,2,BOS,NJD,Boston Bruins,New Jersey Devils,4,1,16,34,REG
 2026020617,2026-12-27,2,OTT,NYI,Ottawa Senators,New York Islanders,1,2,31,28,REG
 2026020618,2026-12-27,2,COL,ANA,Colorado Avalanche,Anaheim Ducks,3,4,38,25,REG
+2026020619,2026-12-28,2,VGK,MIN,Vegas Golden Knights,Minnesota Wild,3,4,20,28,OT

@@ -1309,3 +1309,5 @@ game_id,date,player_id,name,team,opp,shots_against,saves,goals_against,decision,
 2026020618,2026-12-27,8475809,Scott Wedgewood,COL,ANA,25,21,4,L,True,3387
 2026020618,2026-12-27,8478024,Ville Husso,ANA,COL,27,25,2,,True,2334
 2026020618,2026-12-27,8480843,Lukas Dostal,ANA,COL,11,10,1,W,False,1251
+2026020619,2026-12-28,8479394,Carter Hart,VGK,MIN,28,24,4,O,True,3632
+2026020619,2026-12-28,8479406,Filip Gustavsson,MIN,VGK,20,17,3,W,True,3632

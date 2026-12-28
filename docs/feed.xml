@@ -6,7 +6,14 @@
   <atom:link href="https://juhaopesonen.github.io/NHL-stats/feed.xml" rel="self" type="application/rss+xml"/>
   <description>NHL:n yön otteluiden syvädata ja nostot suomeksi: xG, putket, suomalaiset ja loukkaantumiset.</description>
   <language>fi</language>
-  <lastBuildDate>Mon, 28 Dec 2026 18:14:26 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 22:32:43 +0000</lastBuildDate>
+  <item>
+    <title>NHL-yöraportti 28.12.2026 – 1 ottelua</title>
+    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-28.html</link>
+    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-28.html</guid>
+    <pubDate>Mon, 28 Dec 2026 22:32:43 +0000</pubDate>
+    <description>&lt;p&gt;Ottelut maanantai 28.12.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Pisteputki jatkui 3 pelaajalla (peliä putkessa): Quinn Hughes (MIN) 7, Mitch Marner (VGK) 6, Kirill Kaprizov (MIN) 5.&lt;/li&gt;&lt;li&gt;Raphael Lavoie (VGK) pelasi 14.16, kun aiempi keskiarvo on 10.32.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 1 pelasi, yhteensä 0+0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-28.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>NHL-yöraportti 27.12.2026 – 7 ottelua</title>
     <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-12-27.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-29.html</guid>
     <pubDate>Mon, 30 Nov 2026 05:17:32 +0000</pubDate>
     <description>&lt;p&gt;Ottelut sunnuntai 29.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Teuvo Teravainen (CHI): teki 2 maalia vain 0,24 ixG:n laukauksista; katkaisi 17 ottelun maalittoman jakson; keräsi 3 pistettä (2+1).&lt;/li&gt;&lt;li&gt;Elias Lindholm (BOS) pelasi yöllä 5.37 – nyt IR-listalla, vamma: käsi, arvioitu paluu 1.1. (n. 5 vk).&lt;/li&gt;&lt;li&gt;Jonas Brodin (MIN) katkaisi 28 ottelun maalittoman jakson.&lt;/li&gt;&lt;li&gt;Liam Ohgren (VAN): katkaisi 10 ottelun maalittoman jakson; pelasi 19.27, kun aiempi keskiarvo on 14.03.&lt;/li&gt;&lt;li&gt;Marco Rossi (VAN) pelasi 22.12, kun aiempi keskiarvo on 15.39.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 2 pelasi, yhteensä 2+1 – Teuvo Teravainen 2+1&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-29.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>NHL-yöraportti 28.11.2026 – 13 ottelua</title>
-    <link>https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-28.html</link>
-    <guid isPermaLink="true">https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-28.html</guid>
-    <pubDate>Sun, 29 Nov 2026 07:03:53 +0000</pubDate>
-    <description>&lt;p&gt;Ottelut lauantai 28.11.2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Brock Nelson (COL): teki hattutempun, tehot 3+1; teki 3 maalia vain 0,87 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;William Karlsson (VGK): teki hattutempun, tehot 3+0; teki 3 maalia vain 0,92 ixG:n laukauksista.&lt;/li&gt;&lt;li&gt;Jack Eichel (VGK): jatkoi pisteputkensa 7 otteluun (putken aikana 3+8); keräsi 3 pistettä (0+3).&lt;/li&gt;&lt;li&gt;Ryan Leonard (WSH) jatkoi pisteputkensa 8 otteluun (putken aikana 5+6).&lt;/li&gt;&lt;li&gt;Pisteputki jatkui 5 pelaajalla (peliä putkessa): Logan Cooley (UTA) 7, Filip Forsberg (NSH) 6, Jake Guentzel (TBL) 6, Pavel Buchnevich (STL) 6, Sam Bennett (FLA) 5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suomalaiset: 25 pelasi, yhteensä 7+10 – Miro Heiskanen 1+4, Mikko Rantanen 2+0, Artturi Lehkonen 1+1, Mikael Granlund 0+2, Sebastian Aho 1+0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://juhaopesonen.github.io/NHL-stats/raportit/2026-11-28.html&quot;&gt;Koko raportti&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
