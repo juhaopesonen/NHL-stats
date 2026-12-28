@@ -610,3 +610,10 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020609,2026-12-26,2,VAN,CGY,Vancouver Canucks,Calgary Flames,1,2,24,26,REG
 2026020610,2026-12-26,2,UTA,LAK,Utah Mammoth,Los Angeles Kings,0,4,31,29,REG
 2026020611,2026-12-26,2,VGK,SJS,Vegas Golden Knights,San Jose Sharks,3,4,27,23,SO
+2026020612,2026-12-27,2,PHI,CHI,Philadelphia Flyers,Chicago Blackhawks,1,3,21,28,REG
+2026020613,2026-12-27,2,EDM,CBJ,Edmonton Oilers,Columbus Blue Jackets,4,3,29,28,OT
+2026020614,2026-12-27,2,NYR,STL,New York Rangers,St. Louis Blues,4,2,19,29,REG
+2026020615,2026-12-27,2,DAL,MTL,Dallas Stars,Montréal Canadiens,2,3,18,31,OT
+2026020616,2026-12-27,2,BOS,NJD,Boston Bruins,New Jersey Devils,4,1,16,34,REG
+2026020617,2026-12-27,2,OTT,NYI,Ottawa Senators,New York Islanders,1,2,31,28,REG
+2026020618,2026-12-27,2,COL,ANA,Colorado Avalanche,Anaheim Ducks,3,4,38,25,REG
