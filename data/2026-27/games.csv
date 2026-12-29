@@ -618,3 +618,9 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020617,2026-12-27,2,OTT,NYI,Ottawa Senators,New York Islanders,1,2,31,28,REG
 2026020618,2026-12-27,2,COL,ANA,Colorado Avalanche,Anaheim Ducks,3,4,38,25,REG
 2026020619,2026-12-28,2,VGK,MIN,Vegas Golden Knights,Minnesota Wild,3,4,20,28,OT
+2026020620,2026-12-28,2,DET,BUF,Detroit Red Wings,Buffalo Sabres,6,2,25,29,REG
+2026020621,2026-12-28,2,NSH,FLA,Nashville Predators,Florida Panthers,2,3,32,44,OT
+2026020622,2026-12-28,2,EDM,WSH,Edmonton Oilers,Washington Capitals,2,4,24,30,REG
+2026020623,2026-12-28,2,TBL,CAR,Tampa Bay Lightning,Carolina Hurricanes,2,6,17,31,REG
+2026020624,2026-12-28,2,SJS,WPG,San Jose Sharks,Winnipeg Jets,5,0,19,29,REG
+2026020625,2026-12-28,2,LAK,VAN,Los Angeles Kings,Vancouver Canucks,3,2,27,18,REG
