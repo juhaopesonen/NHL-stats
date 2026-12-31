@@ -635,3 +635,8 @@ game_id,date,game_type,away,home,away_name,home_name,away_score,home_score,away_
 2026020634,2026-12-29,2,NJD,UTA,New Jersey Devils,Utah Mammoth,2,5,17,33,REG
 2026020635,2026-12-29,2,PHI,SEA,Philadelphia Flyers,Seattle Kraken,1,3,25,35,REG
 2026020636,2026-12-29,2,TOR,ANA,Toronto Maple Leafs,Anaheim Ducks,5,2,29,33,REG
+2026020637,2026-12-30,2,WSH,NYI,Washington Capitals,New York Islanders,4,2,39,20,REG
+2026020638,2026-12-30,2,BUF,FLA,Buffalo Sabres,Florida Panthers,3,4,34,37,SO
+2026020639,2026-12-30,2,EDM,BOS,Edmonton Oilers,Boston Bruins,4,1,28,28,REG
+2026020640,2026-12-30,2,SEA,VAN,Seattle Kraken,Vancouver Canucks,1,3,29,21,REG
+2026020641,2026-12-30,2,TOR,LAK,Toronto Maple Leafs,Los Angeles Kings,2,3,31,22,REG
